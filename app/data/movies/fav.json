@@ -6352,5 +6352,23 @@
     "imdbId": "tt33764258",
     "language": "English, Greek",
     "country": "United Kingdom, United States, Canada, New Zealand, Iceland"
+  },
+  {
+    "id": 652,
+    "title": "Blade",
+    "year": "1998",
+    "genre": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "director": "Stephen Norrington",
+    "duration": "120 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzAzMmY3OWMtNDgyMS00Y2U4LTlmM2UtY2YwMmM0MDI5ODJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "description": "In a world where vampires walk the earth, Blade has a goal. His goal is to rid the world of all vampire evil. When Blade witnesses a vampire bite Dr. Karen Jenson, he fights away the beast and takes Jenson back to his hideout. Here, alongside Abraham Whistler, Blade attempts to help heal Jenson. The vampire Quinn who was attacked by Blade, reports back to his master Deacon Frost, who is planning a huge surprise for the human population.",
+    "imdb": "7.1",
+    "imdbId": "tt0120611",
+    "language": "English, Russian, Serbian",
+    "country": "United States"
   }
 ]
