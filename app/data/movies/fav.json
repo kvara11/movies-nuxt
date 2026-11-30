@@ -6370,5 +6370,23 @@
     "imdbId": "tt0120611",
     "language": "English, Russian, Serbian",
     "country": "United States"
+  },
+  {
+    "id": 653,
+    "title": "City of Life and Death",
+    "year": "2009",
+    "genre": [
+      "Drama",
+      "History",
+      "War"
+    ],
+    "director": "Chuan Lu",
+    "duration": "133 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDMxM2YxMWMtYTgxOC00YWU5LWE5NWEtNGI2MWQ4NTI0MTFmXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "description": "In 1937, Japan occupied Nanjing, the Chinese capital. There was a battle and subsequent atrocities against the inhabitants, especially those who took refuge in the International Security Zone.",
+    "imdb": "7.7",
+    "imdbId": "tt1124052",
+    "language": "Mandarin, English, Japanese, German",
+    "country": "China, Hong Kong, United Kingdom"
   }
 ]
