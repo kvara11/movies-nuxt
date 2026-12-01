@@ -20,10 +20,10 @@ const __dataPath = '../app/data/movies/';
 
 // <><><><><><><>  only change <<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 /** @type {TargetFile} */
-let targetFile = 'fav.json';
+let targetFile = 'comedy.json';
 
 const needImdbIds = [
-  'tt1124052',
+  'tt0118843',
 ];
 
 // <<<<<<<<<<<<<<<<<<<<<<<<<<<>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

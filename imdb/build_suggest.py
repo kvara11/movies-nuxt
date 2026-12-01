@@ -261,7 +261,7 @@ CULT = pick([
     "Heavy Metal", "Wizards", "Fire and Ice", "Under the Silver Lake", "Where the Buffalo Roam",
     "The Endless", "The Fourth Dimension", "Dante's Inferno", "A Page of Madness", "Spicy City",
     "Superjail!", "Redline", "MFKZ", "Demon City Shinjuku", "On the Silver Globe", "Irreversible",
-    "Faust|1994", "THX 1138", "The Man from Earth", "Korgoth of Barbaria", "Tonite Let's All Make Love in London",
+    "Faust|1994", "THX 1138", "The Man from Earth", "Tonite Let's All Make Love in London",
     "One + One", "More",
 ])
 

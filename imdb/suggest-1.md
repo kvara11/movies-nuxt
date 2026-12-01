@@ -163,7 +163,6 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.7 | **8 Minutes** <sub>tt7016518</sub> | 2017 | 13 | Giorgi Gogichaishvili · few votes |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
 | 7.8 | Room 8 <sub>tt2949338</sub> | 2013 | 7 | James W. Griffiths |
 | 7.7 | The Amazing Screw-On Head <sub>tt0468445</sub> | 2005 | 22 | Chris Prynoski |
@@ -325,7 +324,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **The Midnight Gospel (S)** <sub>tt11639414</sub> | 2020 | 23/ep | Animation, Adventure, Comedy |
 | 8.2 | **Trigun (S)** <sub>tt0251439</sub> | 1998 | 24/ep | Space western |
@@ -370,7 +368,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Black Sails (S)** <sub>tt2375692</sub> | 2014 | 60/ep | Action, Adventure, Drama |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
@@ -437,7 +434,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **The Midnight Gospel (S)** <sub>tt11639414</sub> | 2020 | 23/ep | Animation, Adventure, Comedy |
 | 8.2 | **Undone (S)** <sub>tt8101850</sub> | 2019 | 30/ep | Animation, Drama, Fantasy |
@@ -499,7 +495,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.6 | **The X-Files (S)** <sub>tt0106179</sub> | 1993 | 45/ep | Adventure, Crime, Drama |
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Sense8 (S)** <sub>tt2431438</sub> | 2015 | 60/ep | Drama, Mystery, Sci-Fi |
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
@@ -581,7 +576,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 7.9 | Paranoia Agent (S) <sub>tt0433722</sub> | 2004 | 25/ep | Satoshi Kon, 13 eps |
 | 7.8 | Creature Commandos (S) <sub>tt26545355</sub> | 2024 | 23/ep | Animation, Action, Adventure |
 | 7.7 | Superjail! (S) <sub>tt1031283</sub> | 2007 | 10/ep | Animation, Action, Comedy |
@@ -695,7 +689,6 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.0 | **The Tale of The Princess Kaguya** <sub>tt2576852</sub> | 2013 | 137 | Isao Takahata |
 | 8.0 | **Waltz with Bashir** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
 | 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Barefoot Gen** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
 | 8.0 | **Rezo** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
@@ -974,7 +967,6 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **Dogville** <sub>tt0276919</sub> | 2003 | 171 | Lars von Trier |
 | 8.0 | **Persona** <sub>tt0060827</sub> | 1966 | 83 | Ingmar Bergman |
 | 8.0 | **The 400 Blows** <sub>tt0053198</sub> | 1959 | 99 | François Truffaut |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
 | 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
@@ -1347,7 +1339,6 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **8½** <sub>tt0056801</sub> | 1963 | 138 | Federico Fellini |
 | 8.0 | **La Strada** <sub>tt0047528</sub> | 1954 | 108 | Federico Fellini |
 | 8.0 | **The Tale of The Princess Kaguya** <sub>tt2576852</sub> | 2013 | 137 | Isao Takahata |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | True Romance <sub>tt0108399</sub> | 1993 | 119 | Tony Scott |
 | 7.9 | Talk to Her <sub>tt0287467</sub> | 2002 | 112 | Pedro Almodóvar |
 | 7.9 | Notorious <sub>tt0038787</sub> | 1946 | 102 | Alfred Hitchcock |
@@ -1558,7 +1549,6 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 | 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.0 | **Roman Holiday** <sub>tt0046250</sub> | 1953 | 118 | William Wyler |
 | 8.0 | **La Dolce Vita** <sub>tt0053779</sub> | 1960 | 174 | Federico Fellini |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.8 | The Breakfast Club <sub>tt0088847</sub> | 1985 | 97 | John Hughes |
 | 7.8 | The Artist <sub>tt1655442</sub> | 2011 | 100 | Michel Hazanavicius |
 | 7.7 | Airplane! <sub>tt0080339</sub> | 1980 | 88 | Jim Abrahams, David Zucker, Jerry Zucker |
@@ -1896,7 +1886,6 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.0 | **Song of the Sea** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | The Tragedy of Man <sub>tt0176694</sub> | 2011 | 166 | Marcell Jankovics |
 | 7.8 | Flow <sub>tt4772188</sub> | 2024 | 85 | Gints Zilbalodis |
 | 7.7 | Black Book <sub>tt0389557</sub> | 2006 | 145 | Paul Verhoeven |
@@ -1950,7 +1939,6 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 7.8 | The Man from Earth <sub>tt0756683</sub> | 2007 | 87 | Richard Schenkman |
 | 7.7 | The Holy Mountain <sub>tt0071615</sub> | 1973 | 114 | Alejandro Jodorowsky |
 | 7.7 | Superjail! (S) <sub>tt1031283</sub> | 2007 | 10/ep | Animation, Action, Comedy |
@@ -2016,7 +2004,6 @@ Light, popular and nothing heavy.
 | 8.0 | **Roman Holiday** <sub>tt0046250</sub> | 1953 | 118 | William Wyler |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
 | 8.0 | **Song of the Sea** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
-| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.8 | The Breakfast Club <sub>tt0088847</sub> | 1985 | 97 | John Hughes |
 | 7.8 | Coraline <sub>tt0327597</sub> | 2009 | 100 | Henry Selick |
@@ -2214,7 +2201,6 @@ All 431 titles with the sections they appear in.
 | Beyond Borders <sub>tt0294357</sub> | Movie | 2003 | 127 | 6.4 | War, Drama |
 | Birdboy: The Forgotten Children <sub>tt5004766</sub> | Movie | 2015 | 76 | 7.2 | 66–80 min, Sci-fi, Horror, Animated film, European |
 | Black Book <sub>tt0389557</sub> | Movie | 2006 | 145 | 7.7 | Crime, War, European |
-| Black Cat, White Cat <sub>tt0118843</sub> | Movie | 1998 | 127 | 8.0 | Top rated, Crime, Drama, Comedy: classic, European, Easy watch |
 | Black Sails (S) <sub>tt2375692</sub> | TV Series | 2014 | 60/ep | 8.2 | One episode, Adventure (short), Historical (short) |
 | Blade <sub>tt0120611</sub> | Movie | 1998 | 120 | 7.1 | Sci-fi, Action, Horror, Easy watch |
 | Blade Runner 2099 (S) <sub>tt18224594</sub> | TV Mini Series | 2026 | — | 5.6 | Futuristic (short), New, Mini-series, Low-rated |
@@ -2328,7 +2314,6 @@ All 431 titles with the sections they appear in.
 | Kalifornia <sub>tt0107302</sub> | Movie | 1993 | 117 | 6.7 | Crime |
 | Killers of the Flower Moon <sub>tt5537002</sub> | Movie | 2023 | 206 | 7.5 | Masters, Epics, Crime, Historical, Western |
 | Kizumonogatari Part 1: Tekketsu <sub>tt3138698</sub> | Movie | 2016 | 64 | 7.3 | Under-1h features, Comedy (short), Anime, Horror (short), Horror, Drama, Anime film, Comedy: more |
-| Korgoth of Barbaria <sub>tt0810644</sub> | TV Short | 2006 | 22 | 8.3 | Short films, Comedy (short), Adventure (short), Animation (short), Futuristic (short), Horror (short), Cult |
 | Koyaanisqatsi <sub>tt0085809</sub> | Movie | 1982 | 86 | 8.2 | Top rated, Under 100 min, Music, Documentary |
 | Kramer vs. Kramer <sub>tt0079417</sub> | Movie | 1979 | 105 | 7.8 | Drama |
 | Kubo and the Two Strings <sub>tt4302938</sub> | Movie | 2016 | 101 | 7.7 | Animated film, About Japan, Samurai, Easy watch |
