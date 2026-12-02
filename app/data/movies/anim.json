@@ -429,5 +429,23 @@
     "imdbId": "tt21056886",
     "language": "English",
     "country": "United States"
+  },
+  {
+    "id": 656,
+    "title": "Common Side Effects",
+    "year": "2024–",
+    "genre": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "director": "N/A",
+    "duration": "N/A",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDMwOTFhMTUtYTYwOS00NDQwLTk1YTAtN2E2MzdiMWNkOWQ5XkEyXkFqcGc@._V1_QL75_UY562_CR24,0,380,562_.jpg",
+    "description": "Two former classmates uncover a sinister conspiracy to destroy a mushroom that can cure all the world's diseases.",
+    "imdb": "8.5",
+    "imdbId": "tt28093628",
+    "language": "English",
+    "country": "United States"
   }
 ]

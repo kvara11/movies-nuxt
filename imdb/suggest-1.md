@@ -110,7 +110,6 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | 8.8 | **Berserk (S)** <sub>tt0318871</sub> | 1997 | 23/ep | Animation, Action, Adventure |
 | 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
 | 8.6 | **Rurouni Kenshin: Trust & Betrayal (S)** <sub>tt0203082</sub> | 1999 | 30/ep | 4 OVAs, finishable |
-| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Solo Leveling (S)** <sub>tt21209876</sub> | 2024 | ~24/ep | Animation, Action, Adventure |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
@@ -319,7 +318,6 @@ Everything here is under about an hour per sitting (per episode for series).
 |---|---|---|---|---|
 | 8.8 | **Succession (S)** <sub>tt7660850</sub> | 2018 | 60/ep | Comedy, Drama |
 | 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
-| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
@@ -573,7 +571,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.8 | **Berserk (S)** <sub>tt0318871</sub> | 1997 | 23/ep | Animation, Action, Adventure |
-| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
 | 7.9 | Paranoia Agent (S) <sub>tt0433722</sub> | 2004 | 25/ep | Satoshi Kon, 13 eps |
@@ -1995,7 +1992,6 @@ Light, popular and nothing heavy.
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
-| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
 | 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
@@ -2577,7 +2573,6 @@ All 431 titles with the sections they appear in.
 | WarGames <sub>tt0086567</sub> | Movie | 1983 | 114 | 7.1 | Sci-fi, Action, Crime, Tech |
 | Watership Down <sub>tt0078480</sub> | Movie | 1978 | 92 | 7.5 | Animated film |
 | Werwulf <sub>tt35514120</sub> | Movie | 2026 | 120 | — | Horror, New |
-| What We Do in the Shadows (S) <sub>tt7908628</sub> | TV Series | 2019 | 30/ep | 8.5 | Short episodes, Comedy (short), Horror (short), Easy watch |
 | Where the Buffalo Roam <sub>tt0081748</sub> | Movie | 1980 | 99 | 6.5 | Biopic, Comedy: absurd, Cult |
 | Wild Strawberries <sub>tt0050986</sub> | Movie | 1957 | 92 | 8.1 | Top rated, Masters, Under 100 min, Drama, European, Early classic |
 | Wings of Desire <sub>tt0093191</sub> | Movie | 1987 | 128 | 7.9 | Masters, Drama, Fantasy, European |
