@@ -651,7 +651,6 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.3 | **Ikiru** <sub>tt0044741</sub> | 1952 | 143 | Akira Kurosawa |
 | 8.3 | **War and Peace** <sub>tt0063794</sub> | 1965 | 373 | Sergey Bondarchuk |
 | 8.2 | **Prisoners** <sub>tt1392214</sub> | 2013 | 153 | Denis Villeneuve |
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **The Thing** <sub>tt0084787</sub> | 1982 | 109 | John Carpenter |
 | 8.2 | **Vertigo** <sub>tt0052357</sub> | 1958 | 128 | Alfred Hitchcock |
 | 8.2 | **To Kill a Mockingbird** <sub>tt0056592</sub> | 1962 | 129 | Robert Mulligan |
@@ -800,13 +799,11 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **The Thing** <sub>tt0084787</sub> | 1982 | 109 | John Carpenter |
 | 8.2 | **Metropolis** <sub>tt0017136</sub> | 1927 | 150 | Fritz Lang |
 | 8.0 | **Planet of the Apes** <sub>tt0063442</sub> | 1968 | 112 | Franklin J. Schaffner |
 | 8.0 | **Stalker** <sub>tt0079944</sub> | 1979 | 162 | Andrei Tarkovsky |
 | 7.9 | Arrival <sub>tt2543164</sub> | 2016 | 116 | Denis Villeneuve |
-| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.9 | Solaris <sub>tt0069293</sub> | 1972 | 167 | Andrei Tarkovsky |
 | 7.9 | The Tragedy of Man <sub>tt0176694</sub> | 2011 | 166 | Marcell Jankovics |
@@ -879,14 +876,12 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.7 | **Battlestar Galactica (S)** <sub>tt0407362</sub> | 2004 | 45/ep | Action, Adventure, Drama |
 | 8.6 | **Andor (S)** <sub>tt9253284</sub> | 2022 | 60/ep | Adventure, Drama, Fantasy |
 | 8.4 | **Orb: On the Movements of the Earth (S)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **Trigun (S)** <sub>tt0251439</sub> | 1998 | 24/ep | Space western |
 | 8.1 | **For All Mankind (S)** <sub>tt7772588</sub> | 2019 | 60/ep | Alternate-history space race |
 | 8.0 | **Planet of the Apes** <sub>tt0063442</sub> | 1968 | 112 | Franklin J. Schaffner |
 | 8.0 | **The Orville (S)** <sub>tt5691552</sub> | 2017 | 45/ep | Adventure, Comedy, Sci-Fi |
 | 7.9 | Arrival <sub>tt2543164</sub> | 2016 | 116 | Denis Villeneuve |
-| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.9 | Solaris <sub>tt0069293</sub> | 1972 | 167 | Andrei Tarkovsky |
 | 7.8 | Interstella 5555 <sub>tt0368667</sub> | 2003 | 68 | Daisuke Nishio, Hirotoshi Rissen, Kazuhisa Takenouchi |
@@ -912,7 +907,6 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.8 | The Fighter <sub>tt0964517</sub> | 2010 | 116 | David O. Russell |
 | 7.7 | Everything Everywhere All at Once <sub>tt6710474</sub> | 2022 | 139 | Daniel Kwan, Daniel Scheinert |
@@ -966,7 +960,6 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **The 400 Blows** <sub>tt0053198</sub> | 1959 | 99 | François Truffaut |
 | 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
-| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Mulholland Drive <sub>tt0166924</sub> | 2001 | 147 | David Lynch |
 | 7.9 | True Romance <sub>tt0108399</sub> | 1993 | 119 | Tony Scott |
 | 7.9 | Notorious <sub>tt0038787</sub> | 1946 | 102 | Alfred Hitchcock |
@@ -1618,7 +1611,6 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 7.3 | The Secret Life of Walter Mitty <sub>tt0359950</sub> | 2013 | 114 | Ben Stiller |
 | 7.1 | Shakespeare in Love <sub>tt0138097</sub> | 1998 | 123 | John Madden |
 | 7.0 | That Thing You Do! <sub>tt0117887</sub> | 1996 | 108 | Tom Hanks |
@@ -1993,7 +1985,6 @@ Light, popular and nothing heavy.
 |---|---|---|---|---|
 | 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.0 | **Castle in the Sky** <sub>tt0092067</sub> | 1986 | 124 | Hayao Miyazaki |
@@ -2037,7 +2028,6 @@ Light, popular and nothing heavy.
 | 8.4 | **Orb: On the Movements of the Earth (S)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
 | 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
-| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
 | 7.8 | Flow <sub>tt4772188</sub> | 2024 | 85 | Gints Zilbalodis |
@@ -2243,7 +2233,6 @@ All 431 titles with the sections they appear in.
 | Destino <sub>tt0377770</sub> | Short | 2003 | 7 | 7.5 | Short films, Quick bites, Animation (short), Arthouse (short) |
 | Diary of a Country Priest <sub>tt0042619</sub> | Movie | 1951 | 95 | 7.7 | Under 100 min, Drama, European, Early classic |
 | Didi mtsvane veli (The Great Green Valley) <sub>tt0274462</sub> | Movie | 1967 | 85 | 7.9 | Under 100 min, Drama, Georgian |
-| District 9 <sub>tt1136608</sub> | Movie | 2009 | 112 | 7.9 | Sci-fi, Space, Action, Crime |
 | Do the Right Thing <sub>tt0097216</sub> | Movie | 1989 | 120 | 7.9 | Masters, Comedy: dark |
 | Dogville <sub>tt0276919</sub> | Movie | 2003 | 171 | 8.0 | Top rated, Masters, Crime, European |
 | Driver's Ed <sub>tt9308022</sub> | Movie | 2025 | 102 | 5.5 | Action, Drama, Comedy: feel-good, New, Low-rated |
@@ -2396,7 +2385,6 @@ All 431 titles with the sections they appear in.
 | Ponyo <sub>tt0876563</sub> | Movie | 2008 | 101 | 7.6 | Masters, Anime film, Comedy: animated, Easy watch |
 | Possum <sub>tt6081670</sub> | Movie | 2018 | 85 | 5.8 | Mystery, Horror, Cult, Low-rated |
 | Prisoners <sub>tt1392214</sub> | Movie | 2013 | 153 | 8.2 | Top rated, Masters, Crime, Mystery |
-| Project Hail Mary <sub>tt12042730</sub> | Movie | 2026 | 156 | 8.2 | Top rated, Sci-fi, Space, Comedy: feel-good, Easy watch, New |
 | Puparia <sub>tt13680598</sub> | Short | 2020 | 3 | 7.4 | Short films, Quick bites, Anime |
 | Ramayana: The Legend of Prince Rama <sub>tt0259534</sub> | Movie | 1993 | 135 | 9.1 | Top rated, Anime film |
 | Rashomon <sub>tt0042876</sub> | Movie | 1950 | 88 | 8.1 | Top rated, Masters, Under 100 min, Crime, Mystery, Japanese, Samurai, Early classic |
