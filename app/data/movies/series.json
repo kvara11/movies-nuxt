@@ -744,5 +744,23 @@
     "imdbId": "tt7908628",
     "language": "English",
     "country": "United States, Canada"
+  },
+  {
+    "id": 659,
+    "title": "Fallout",
+    "year": "2024–",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "director": "N/A",
+    "duration": "N/A",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzE1MTZmY2ItMTgxNi00OGU5LTk4NTItMmY2ODFhYzhjZjRkXkEyXkFqcGc@._V1_QL75_UX380_CR0,57,380,562_.jpg",
+    "description": "Years after a nuclear apocalypse devastates America, a violent raid by bandits on an underground fallout shelter forces one of its residents to set out into a barren wasteland filled with radiation, mutated monsters, and a lawless society of those who remained on the surface.",
+    "imdb": "8.3",
+    "imdbId": "tt12637874",
+    "language": "English",
+    "country": "United States"
   }
 ]
