@@ -212,7 +212,6 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.4 | **Ozark (S)** <sub>tt5071412</sub> | 2017 | 60/ep | Crime, Drama, Thriller |
 | 8.4 | **Babylon Berlin (S)** <sub>tt4378376</sub> | 2017 | 45/ep | Crime, Drama, History |
-| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
 | 8.2 | **Sense8 (S)** <sub>tt2431438</sub> | 2015 | 60/ep | Drama, Mystery, Sci-Fi |
@@ -363,7 +362,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
-| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
 | 8.2 | **Black Sails (S)** <sub>tt2375692</sub> | 2014 | 60/ep | Action, Adventure, Drama |
@@ -492,7 +490,6 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.6 | **Severance (S)** <sub>tt11280740</sub> | 2022 | 50/ep | Drama, Mystery, Sci-Fi |
 | 8.6 | **The X-Files (S)** <sub>tt0106179</sub> | 1993 | 45/ep | Adventure, Crime, Drama |
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
-| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.2 | **Sense8 (S)** <sub>tt2431438</sub> | 2015 | 60/ep | Drama, Mystery, Sci-Fi |
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
@@ -2026,7 +2023,6 @@ Light, popular and nothing heavy.
 |---|---|---|---|---|
 | 8.5 | **Solo Leveling (S)** <sub>tt21209876</sub> | 2024 | ~24/ep | Animation, Action, Adventure |
 | 8.4 | **Orb: On the Movements of the Earth (S)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
-| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
@@ -2249,7 +2245,6 @@ All 431 titles with the sections they appear in.
 | Everybody Rides the Carousel <sub>tt0220450</sub> | Movie | 1976 | 72 | 6.6 | 66–80 min, Animated film |
 | Everything Everywhere All at Once <sub>tt6710474</sub> | Movie | 2022 | 139 | 7.7 | Sci-fi, Action, Fantasy, Comedy: absurd |
 | Face/Off <sub>tt0119094</sub> | Movie | 1997 | 138 | 7.3 | Sci-fi, Action, Crime, Easy watch |
-| Fallout (S) <sub>tt12637874</sub> | TV Series | 2024 | 60/ep | 8.3 | One episode, Adventure (short), Futuristic (short), New |
 | Fanny and Alexander <sub>tt0083922</sub> | Movie | 1982 | 188 | 8.1 | Top rated, Masters, Epics, Drama, European |
 | Fantastic Planet <sub>tt0070544</sub> | Movie | 1973 | 72 | 7.6 | 66–80 min, Sci-fi, Space, Animated film, European |
 | Fargo (S) <sub>tt2802850</sub> | TV Series | 2014 | 60/ep | 8.9 | One episode, Crime (short) |
