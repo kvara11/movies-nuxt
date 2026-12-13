@@ -6388,5 +6388,23 @@
     "imdbId": "tt1124052",
     "language": "Mandarin, English, Japanese, German",
     "country": "China, Hong Kong, United Kingdom"
+  },
+  {
+    "id": 660,
+    "title": "Arrival",
+    "year": "2016",
+    "genre": [
+      "Drama",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "director": "Denis Villeneuve",
+    "duration": "116 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "description": "Linguistics professor Louise Banks leads an elite team of investigators when gigantic spaceships touchdown in 12 locations around the world. As nations teeter on the verge of global war, Banks and her crew must race against time to find a way to communicate with the extraterrestrial visitors. Hoping to unravel the mystery, she takes a chance that could threaten her life and quite possibly all of mankind.",
+    "imdb": "7.9",
+    "imdbId": "tt2543164",
+    "language": "English, Mandarin, Russian",
+    "country": "Canada, United States"
   }
 ]
