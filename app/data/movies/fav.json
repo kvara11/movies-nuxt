@@ -6406,5 +6406,23 @@
     "imdbId": "tt2543164",
     "language": "English, Mandarin, Russian",
     "country": "Canada, United States"
+  },
+  {
+    "id": 661,
+    "title": "Armageddon",
+    "year": "1998",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "director": "Michael Bay",
+    "duration": "151 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzQ3MzJmZjUtNTc0OC00ZWRiLWJkMTYtMTZkMDVhMDQ4OGU4XkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "description": "In \"Armageddon,\" a catastrophic meteor shower destroys the Space Shuttle Atlantis and devastates parts of the world. NASA discovers that a Texas-sized asteroid is on a collision course with Earth, threatening global extinction in 18 days. To prevent this disaster, NASA recruits Harry Stamper (Bruce Willis), the world's best deep-sea oil driller, and his team to plant a nuclear bomb deep within the asteroid. After rigorous training and harrowing challenges in space, Harry and his crew face numerous obstacles, including a crash landing and deadly rock storms. Ultimately, Harry sacrifices himself to ensure the bomb detonates, splitting the asteroid and saving Earth. The film concludes with the surviving crew returning as heroes, honoring their fallen comrades.",
+    "imdb": "6.7",
+    "imdbId": "tt0120591",
+    "language": "English, Russian, Indonesian",
+    "country": "United States"
   }
 ]
