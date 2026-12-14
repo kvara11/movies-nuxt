@@ -1,6 +1,6 @@
 # IMDb Watchlist: What to Watch
 
-Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 series, 18 shorts and short TV specials).
+Built from `imdb-watchlist.csv` on 2026-12-14: **429 titles** (324 movies, 87 series, 18 shorts and short TV specials).
 
 - **(S)** after a title means it's a **series** (or mini-series). Its length is **per episode**.
 - "~" means IMDb lists no runtime; the value is the usual episode length.
@@ -108,8 +108,8 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | 9.0 | **Bleach: Thousand-Year Blood War (S)** <sub>tt14986406</sub> | 2022 | 24/ep | Animation, Action, Adventure |
 | 9.0 | **Legend of the Galactic Heroes (S)** <sub>tt0096633</sub> | 1988 | 25/ep | Epic space opera, 110 eps |
 | 8.8 | **Berserk (S)** <sub>tt0318871</sub> | 1997 | 23/ep | Animation, Action, Adventure |
-| 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
 | 8.6 | **Rurouni Kenshin: Trust & Betrayal (S)** <sub>tt0203082</sub> | 1999 | 30/ep | 4 OVAs, finishable |
+| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Solo Leveling (S)** <sub>tt21209876</sub> | 2024 | ~24/ep | Animation, Action, Adventure |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
@@ -162,6 +162,7 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.7 | **8 Minutes** <sub>tt7016518</sub> | 2017 | 13 | Giorgi Gogichaishvili · few votes |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
 | 7.8 | Room 8 <sub>tt2949338</sub> | 2013 | 7 | James W. Griffiths |
 | 7.7 | The Amazing Screw-On Head <sub>tt0468445</sub> | 2005 | 22 | Chris Prynoski |
@@ -212,6 +213,7 @@ Built from `imdb-watchlist.csv` on 2026-11-30: **431 titles** (325 movies, 88 se
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.4 | **Ozark (S)** <sub>tt5071412</sub> | 2017 | 60/ep | Crime, Drama, Thriller |
 | 8.4 | **Babylon Berlin (S)** <sub>tt4378376</sub> | 2017 | 45/ep | Crime, Drama, History |
+| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
 | 8.2 | **Sense8 (S)** <sub>tt2431438</sub> | 2015 | 60/ep | Drama, Mystery, Sci-Fi |
@@ -316,11 +318,12 @@ Everything here is under about an hour per sitting (per episode for series).
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.8 | **Succession (S)** <sub>tt7660850</sub> | 2018 | 60/ep | Comedy, Drama |
-| 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
+| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **The Midnight Gospel (S)** <sub>tt11639414</sub> | 2020 | 23/ep | Animation, Adventure, Comedy |
 | 8.2 | **Trigun (S)** <sub>tt0251439</sub> | 1998 | 24/ep | Space western |
@@ -362,8 +365,10 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.5 | **Rurouni Kenshin (S)** <sub>tt0182629</sub> | 1996 | 24/ep | Animation, Action, Adventure |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
+| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Piece (S)** <sub>tt11737520</sub> | 2023 | 60/ep | Action, Adventure, Comedy |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Black Sails (S)** <sub>tt2375692</sub> | 2014 | 60/ep | Action, Adventure, Drama |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
@@ -430,6 +435,7 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **The Midnight Gospel (S)** <sub>tt11639414</sub> | 2020 | 23/ep | Animation, Adventure, Comedy |
 | 8.2 | **Undone (S)** <sub>tt8101850</sub> | 2019 | 30/ep | Animation, Drama, Fantasy |
@@ -490,6 +496,8 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.6 | **Severance (S)** <sub>tt11280740</sub> | 2022 | 50/ep | Drama, Mystery, Sci-Fi |
 | 8.6 | **The X-Files (S)** <sub>tt0106179</sub> | 1993 | 45/ep | Adventure, Crime, Drama |
 | 8.5 | **Pantheon (S)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
+| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 8.2 | **Sense8 (S)** <sub>tt2431438</sub> | 2015 | 60/ep | Drama, Mystery, Sci-Fi |
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
@@ -568,8 +576,10 @@ Everything here is under about an hour per sitting (per episode for series).
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.8 | **Berserk (S)** <sub>tt0318871</sub> | 1997 | 23/ep | Animation, Action, Adventure |
+| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.4 | **Lastman (S)** <sub>tt6296094</sub> | 2016 | 11/ep | Animation, Action, Adventure |
 | 8.3 | **Castlevania (S)** <sub>tt6517102</sub> | 2017 | 23/ep | Western studio, anime-style |
+| 8.3 | **Korgoth of Barbaria** <sub>tt0810644</sub> | 2006 | 22 | Aaron Springer |
 | 7.9 | Paranoia Agent (S) <sub>tt0433722</sub> | 2004 | 25/ep | Satoshi Kon, 13 eps |
 | 7.8 | Creature Commandos (S) <sub>tt26545355</sub> | 2024 | 23/ep | Animation, Action, Adventure |
 | 7.7 | Superjail! (S) <sub>tt1031283</sub> | 2007 | 10/ep | Animation, Action, Comedy |
@@ -630,7 +640,7 @@ Short titles that don't fit any genre above.
 
 [↑ Back to contents](#contents)
 
-The strongest feature films on the watchlist (325 movies, median length 109 min).
+The strongest feature films on the watchlist (324 movies, median length 110 min).
 
 <a id="top-imdb-rated-movies-8-0-and-higher"></a>
 
@@ -648,6 +658,7 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.3 | **Ikiru** <sub>tt0044741</sub> | 1952 | 143 | Akira Kurosawa |
 | 8.3 | **War and Peace** <sub>tt0063794</sub> | 1965 | 373 | Sergey Bondarchuk |
 | 8.2 | **Prisoners** <sub>tt1392214</sub> | 2013 | 153 | Denis Villeneuve |
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **The Thing** <sub>tt0084787</sub> | 1982 | 109 | John Carpenter |
 | 8.2 | **Vertigo** <sub>tt0052357</sub> | 1958 | 128 | Alfred Hitchcock |
 | 8.2 | **To Kill a Mockingbird** <sub>tt0056592</sub> | 1962 | 129 | Robert Mulligan |
@@ -655,7 +666,6 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.2 | **Metropolis** <sub>tt0017136</sub> | 1927 | 150 | Fritz Lang |
 | 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
 | 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
-| 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.1 | **Ben-Hur** <sub>tt0052618</sub> | 1959 | 212 | William Wyler |
 | 8.1 | **Rashomon** <sub>tt0042876</sub> | 1950 | 88 | A samurai's murder told four ways |
@@ -682,6 +692,7 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.0 | **The Tale of The Princess Kaguya** <sub>tt2576852</sub> | 2013 | 137 | Isao Takahata |
 | 8.0 | **Waltz with Bashir** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
 | 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Barefoot Gen** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
 | 8.0 | **Rezo** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
@@ -704,7 +715,7 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | **Hayao Miyazaki** | Castle in the Sky (8.0, 124) · The Wind Rises (7.8, 126) · Ponyo (7.6, 101) |
 | **Isao Takahata** | Grave of the Fireflies (8.5, 88) · The Tale of The Princess Kaguya (8.0, 137) |
 | **Satoshi Kon** | Perfect Blue (8.0, 82) · Paprika (7.7, 90) |
-| **Terry Gilliam** | Monty Python and the Holy Grail (8.1, 91) · Brazil (7.8, 132) · The Adventures of Baron Munchausen (7.1, 126) · The Brothers Grimm (5.9, 118) |
+| **Terry Gilliam** | Brazil (7.8, 132) · The Adventures of Baron Munchausen (7.1, 126) · The Brothers Grimm (5.9, 118) |
 | **Jean-Luc Godard** | Pierrot le fou (7.4, 110) · Contempt (7.4, 102) · Alphaville (6.9, 99) · One + One (6.2, 115) |
 | **Martin Scorsese** | The Irishman (7.8, 209) · The King of Comedy (7.8, 109) · Killers of the Flower Moon (7.5, 206) |
 | **Alejandro Jodorowsky** | The Holy Mountain (7.7, 114) · El Topo (7.2, 125) |
@@ -731,7 +742,6 @@ The strongest feature films on the watchlist (325 movies, median length 109 min)
 | 8.4 | **Paths of Glory** <sub>tt0050825</sub> | 1957 | 88 | Stanley Kubrick |
 | 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
 | 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
-| 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.1 | **Rashomon** <sub>tt0042876</sub> | 1950 | 88 | A samurai's murder told four ways |
 | 8.1 | **Wild Strawberries** <sub>tt0050986</sub> | 1957 | 92 | Ingmar Bergman |
@@ -796,11 +806,13 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **The Thing** <sub>tt0084787</sub> | 1982 | 109 | John Carpenter |
 | 8.2 | **Metropolis** <sub>tt0017136</sub> | 1927 | 150 | Fritz Lang |
 | 8.0 | **Planet of the Apes** <sub>tt0063442</sub> | 1968 | 112 | Franklin J. Schaffner |
 | 8.0 | **Stalker** <sub>tt0079944</sub> | 1979 | 162 | Andrei Tarkovsky |
 | 7.9 | Arrival <sub>tt2543164</sub> | 2016 | 116 | Denis Villeneuve |
+| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.9 | Solaris <sub>tt0069293</sub> | 1972 | 167 | Andrei Tarkovsky |
 | 7.9 | The Tragedy of Man <sub>tt0176694</sub> | 2011 | 166 | Marcell Jankovics |
@@ -873,12 +885,14 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.7 | **Battlestar Galactica (S)** <sub>tt0407362</sub> | 2004 | 45/ep | Action, Adventure, Drama |
 | 8.6 | **Andor (S)** <sub>tt9253284</sub> | 2022 | 60/ep | Adventure, Drama, Fantasy |
 | 8.4 | **Orb: On the Movements of the Earth (S)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **Final Space (S)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **Trigun (S)** <sub>tt0251439</sub> | 1998 | 24/ep | Space western |
 | 8.1 | **For All Mankind (S)** <sub>tt7772588</sub> | 2019 | 60/ep | Alternate-history space race |
 | 8.0 | **Planet of the Apes** <sub>tt0063442</sub> | 1968 | 112 | Franklin J. Schaffner |
 | 8.0 | **The Orville (S)** <sub>tt5691552</sub> | 2017 | 45/ep | Adventure, Comedy, Sci-Fi |
 | 7.9 | Arrival <sub>tt2543164</sub> | 2016 | 116 | Denis Villeneuve |
+| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.9 | Solaris <sub>tt0069293</sub> | 1972 | 167 | Andrei Tarkovsky |
 | 7.8 | Interstella 5555 <sub>tt0368667</sub> | 2003 | 68 | Daisuke Nishio, Hirotoshi Rissen, Kazuhisa Takenouchi |
@@ -904,6 +918,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
+| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.8 | The Fighter <sub>tt0964517</sub> | 2010 | 116 | David O. Russell |
 | 7.7 | Everything Everywhere All at Once <sub>tt6710474</sub> | 2022 | 139 | Daniel Kwan, Daniel Scheinert |
@@ -955,8 +970,10 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **Dogville** <sub>tt0276919</sub> | 2003 | 171 | Lars von Trier |
 | 8.0 | **Persona** <sub>tt0060827</sub> | 1966 | 83 | Ingmar Bergman |
 | 8.0 | **The 400 Blows** <sub>tt0053198</sub> | 1959 | 99 | François Truffaut |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
+| 7.9 | District 9 <sub>tt1136608</sub> | 2009 | 112 | Neill Blomkamp |
 | 7.9 | Mulholland Drive <sub>tt0166924</sub> | 2001 | 147 | David Lynch |
 | 7.9 | True Romance <sub>tt0108399</sub> | 1993 | 119 | Tony Scott |
 | 7.9 | Notorious <sub>tt0038787</sub> | 1946 | 102 | Alfred Hitchcock |
@@ -1326,6 +1343,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **8½** <sub>tt0056801</sub> | 1963 | 138 | Federico Fellini |
 | 8.0 | **La Strada** <sub>tt0047528</sub> | 1954 | 108 | Federico Fellini |
 | 8.0 | **The Tale of The Princess Kaguya** <sub>tt2576852</sub> | 2013 | 137 | Isao Takahata |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | True Romance <sub>tt0108399</sub> | 1993 | 119 | Tony Scott |
 | 7.9 | Talk to Her <sub>tt0287467</sub> | 2002 | 112 | Pedro Almodóvar |
 | 7.9 | Notorious <sub>tt0038787</sub> | 1946 | 102 | Alfred Hitchcock |
@@ -1383,7 +1401,6 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Faust** <sub>tt0016847</sub> | 1926 | 107 | F.W. Murnau |
 | 8.0 | **Pink Floyd: The Wall** <sub>tt0084503</sub> | 1982 | 95 | Alan Parker |
 | 7.9 | Wings of Desire <sub>tt0093191</sub> | 1987 | 128 | Wim Wenders |
@@ -1533,9 +1550,9 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.0 | **Roman Holiday** <sub>tt0046250</sub> | 1953 | 118 | William Wyler |
 | 8.0 | **La Dolce Vita** <sub>tt0053779</sub> | 1960 | 174 | Federico Fellini |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.8 | The Breakfast Club <sub>tt0088847</sub> | 1985 | 97 | John Hughes |
 | 7.8 | The Artist <sub>tt1655442</sub> | 2011 | 100 | Michel Hazanavicius |
 | 7.7 | Airplane! <sub>tt0080339</sub> | 1980 | 88 | Jim Abrahams, David Zucker, Jerry Zucker |
@@ -1608,6 +1625,7 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 7.3 | The Secret Life of Walter Mitty <sub>tt0359950</sub> | 2013 | 114 | Ben Stiller |
 | 7.1 | Shakespeare in Love <sub>tt0138097</sub> | 1998 | 123 | John Madden |
 | 7.0 | That Thing You Do! <sub>tt0117887</sub> | 1996 | 108 | Tom Hanks |
@@ -1650,11 +1668,11 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 
 ## 🎯 Comedy picks by mood
 
-- **You want to laugh out loud:** Airplane!, then Monty Python and the Holy Grail.
+- **You want to laugh out loud:** Airplane!.
 - **You want something clever:** Kumaré, Wag the Dog or The King of Comedy.
 - **You want something chaotic and joyful:** Black Cat, White Cat.
 - **You want something warm:** Roman Holiday, Robot Dreams, Walter Mitty or Project Hail Mary.
-- **You have only an hour:** two episodes of What We Do in the Shadows (S) or Parks and Recreation (S).
+- **You have only an hour:** two episodes of What We Do in the Shadows (S).
 
 ---
 
@@ -1872,6 +1890,7 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.0 | **Song of the Sea** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | The Tragedy of Man <sub>tt0176694</sub> | 2011 | 166 | Marcell Jankovics |
 | 7.8 | Flow <sub>tt4772188</sub> | 2024 | 85 | Gints Zilbalodis |
 | 7.7 | Black Book <sub>tt0389557</sub> | 2006 | 145 | Paul Verhoeven |
@@ -1980,14 +1999,15 @@ Light, popular and nothing heavy.
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.6 | **Parks and Recreation (S)** <sub>tt1266020</sub> | 2009 | 22/ep | Comedy |
+| 8.5 | **What We Do in the Shadows (S)** <sub>tt7908628</sub> | 2019 | 30/ep | Comedy, Fantasy, Horror |
 | 8.5 | **Staged (S)** <sub>tt12369754</sub> | 2020 | 22/ep | David Tennant & Michael Sheen |
-| 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.0 | **Castle in the Sky** <sub>tt0092067</sub> | 1986 | 124 | Hayao Miyazaki |
 | 8.0 | **Roman Holiday** <sub>tt0046250</sub> | 1953 | 118 | William Wyler |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
 | 8.0 | **Song of the Sea** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
+| 8.0 | **Black Cat, White Cat** <sub>tt0118843</sub> | 1998 | 127 | Emir Kusturica |
 | 7.9 | Star Trek <sub>tt0796366</sub> | 2009 | 127 | J.J. Abrams |
 | 7.8 | The Breakfast Club <sub>tt0088847</sub> | 1985 | 97 | John Hughes |
 | 7.8 | Coraline <sub>tt0327597</sub> | 2009 | 100 | Henry Selick |
@@ -2023,7 +2043,9 @@ Light, popular and nothing heavy.
 |---|---|---|---|---|
 | 8.5 | **Solo Leveling (S)** <sub>tt21209876</sub> | 2024 | ~24/ep | Animation, Action, Adventure |
 | 8.4 | **Orb: On the Movements of the Earth (S)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
+| 8.3 | **Fallout (S)** <sub>tt12637874</sub> | 2024 | 60/ep | Action, Adventure, Drama |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
+| 8.2 | **Project Hail Mary** <sub>tt12042730</sub> | 2026 | 156 | Andy Weir adaptation |
 | 8.2 | **Kaiju No. 8 (S)** <sub>tt21975436</sub> | 2024 | 24/ep | Animation, Action, Adventure |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
 | 7.8 | Flow <sub>tt4772188</sub> | 2024 | 85 | Gints Zilbalodis |
@@ -2135,7 +2157,7 @@ Mini-series have a planned ending, so you won't get stuck in a show that runs fo
 
 [↑ Back to contents](#contents)
 
-All 431 titles with the sections they appear in.
+All 429 titles with the sections they appear in.
 
 | Title | Type | Year | Min | Rating | Sections |
 |---|---|---|---|---|---|
@@ -2183,6 +2205,7 @@ All 431 titles with the sections they appear in.
 | Beyond Borders <sub>tt0294357</sub> | Movie | 2003 | 127 | 6.4 | War, Drama |
 | Birdboy: The Forgotten Children <sub>tt5004766</sub> | Movie | 2015 | 76 | 7.2 | 66–80 min, Sci-fi, Horror, Animated film, European |
 | Black Book <sub>tt0389557</sub> | Movie | 2006 | 145 | 7.7 | Crime, War, European |
+| Black Cat, White Cat <sub>tt0118843</sub> | Movie | 1998 | 127 | 8.0 | Top rated, Crime, Drama, Comedy: classic, European, Easy watch |
 | Black Sails (S) <sub>tt2375692</sub> | TV Series | 2014 | 60/ep | 8.2 | One episode, Adventure (short), Historical (short) |
 | Blade <sub>tt0120611</sub> | Movie | 1998 | 120 | 7.1 | Sci-fi, Action, Horror, Easy watch |
 | Blade Runner 2099 (S) <sub>tt18224594</sub> | TV Mini Series | 2026 | — | 5.6 | Futuristic (short), New, Mini-series, Low-rated |
@@ -2229,6 +2252,7 @@ All 431 titles with the sections they appear in.
 | Destino <sub>tt0377770</sub> | Short | 2003 | 7 | 7.5 | Short films, Quick bites, Animation (short), Arthouse (short) |
 | Diary of a Country Priest <sub>tt0042619</sub> | Movie | 1951 | 95 | 7.7 | Under 100 min, Drama, European, Early classic |
 | Didi mtsvane veli (The Great Green Valley) <sub>tt0274462</sub> | Movie | 1967 | 85 | 7.9 | Under 100 min, Drama, Georgian |
+| District 9 <sub>tt1136608</sub> | Movie | 2009 | 112 | 7.9 | Sci-fi, Space, Action, Crime |
 | Do the Right Thing <sub>tt0097216</sub> | Movie | 1989 | 120 | 7.9 | Masters, Comedy: dark |
 | Dogville <sub>tt0276919</sub> | Movie | 2003 | 171 | 8.0 | Top rated, Masters, Crime, European |
 | Driver's Ed <sub>tt9308022</sub> | Movie | 2025 | 102 | 5.5 | Action, Drama, Comedy: feel-good, New, Low-rated |
@@ -2245,6 +2269,7 @@ All 431 titles with the sections they appear in.
 | Everybody Rides the Carousel <sub>tt0220450</sub> | Movie | 1976 | 72 | 6.6 | 66–80 min, Animated film |
 | Everything Everywhere All at Once <sub>tt6710474</sub> | Movie | 2022 | 139 | 7.7 | Sci-fi, Action, Fantasy, Comedy: absurd |
 | Face/Off <sub>tt0119094</sub> | Movie | 1997 | 138 | 7.3 | Sci-fi, Action, Crime, Easy watch |
+| Fallout (S) <sub>tt12637874</sub> | TV Series | 2024 | 60/ep | 8.3 | One episode, Adventure (short), Futuristic (short), New |
 | Fanny and Alexander <sub>tt0083922</sub> | Movie | 1982 | 188 | 8.1 | Top rated, Masters, Epics, Drama, European |
 | Fantastic Planet <sub>tt0070544</sub> | Movie | 1973 | 72 | 7.6 | 66–80 min, Sci-fi, Space, Animated film, European |
 | Fargo (S) <sub>tt2802850</sub> | TV Series | 2014 | 60/ep | 8.9 | One episode, Crime (short) |
@@ -2294,6 +2319,7 @@ All 431 titles with the sections they appear in.
 | Kalifornia <sub>tt0107302</sub> | Movie | 1993 | 117 | 6.7 | Crime |
 | Killers of the Flower Moon <sub>tt5537002</sub> | Movie | 2023 | 206 | 7.5 | Masters, Epics, Crime, Historical, Western |
 | Kizumonogatari Part 1: Tekketsu <sub>tt3138698</sub> | Movie | 2016 | 64 | 7.3 | Under-1h features, Comedy (short), Anime, Horror (short), Horror, Drama, Anime film, Comedy: more |
+| Korgoth of Barbaria <sub>tt0810644</sub> | TV Short | 2006 | 22 | 8.3 | Short films, Comedy (short), Adventure (short), Animation (short), Futuristic (short), Horror (short) |
 | Koyaanisqatsi <sub>tt0085809</sub> | Movie | 1982 | 86 | 8.2 | Top rated, Under 100 min, Music, Documentary |
 | Kramer vs. Kramer <sub>tt0079417</sub> | Movie | 1979 | 105 | 7.8 | Drama |
 | Kubo and the Two Strings <sub>tt4302938</sub> | Movie | 2016 | 101 | 7.7 | Animated film, About Japan, Samurai, Easy watch |
@@ -2337,7 +2363,6 @@ All 431 titles with the sections they appear in.
 | Mishima: A Life in Four Chapters <sub>tt0089603</sub> | Movie | 1985 | 120 | 7.9 | Historical, Biopic, About Japan, Samurai |
 | Mo' Better Blues <sub>tt0100168</sub> | Movie | 1990 | 130 | 6.7 | Masters, Music, Drama |
 | Moneyball <sub>tt1210166</sub> | Movie | 2011 | 133 | 7.6 | Biopic |
-| Monty Python and the Holy Grail <sub>tt0071853</sub> | Movie | 1975 | 91 | 8.1 | Top rated, Masters, Under 100 min, Fantasy, Comedy: classic, Easy watch |
 | Moon Knight (S) <sub>tt10234724</sub> | TV Mini Series | 2022 | 50/ep | 7.3 | One episode, Adventure (short), Mini-series |
 | More <sub>tt0064694</sub> | Movie | 1969 | 112 | 6.4 | Crime, Drama, European, Cult |
 | Moses the Lawgiver (S) <sub>tt0072547</sub> | TV Mini Series | 1974 | 360/ep | 6.1 | Epics, Historical, Mini-series, Long episodes |
@@ -2364,7 +2389,6 @@ All 431 titles with the sections they appear in.
 | Paprika <sub>tt0851578</sub> | Movie | 2006 | 90 | 7.7 | Masters, Under 100 min, Sci-fi, Anime film |
 | Paranoia Agent (S) <sub>tt0433722</sub> | TV Mini Series | 2004 | 25/ep | 7.9 | Short episodes, Anime, Horror (short), Mini-series |
 | Paris, Texas <sub>tt0087884</sub> | Movie | 1984 | 145 | 8.1 | Top rated, Masters, Drama |
-| Parks and Recreation (S) <sub>tt1266020</sub> | TV Series | 2009 | 22/ep | 8.6 | Short episodes, Comedy (short), Easy watch |
 | Pastoral: To Die in the Country <sub>tt0071406</sub> | Movie | 1974 | 104 | 7.7 | Fantasy, Japanese, Cult |
 | Paths of Glory <sub>tt0050825</sub> | Movie | 1957 | 88 | 8.4 | Top rated, Under 100 min, War, Historical, Early classic |
 | Patlabor: The Movie <sub>tt0100339</sub> | Movie | 1989 | 100 | 7.0 | Masters, Sci-fi, Anime film |
@@ -2380,6 +2404,7 @@ All 431 titles with the sections they appear in.
 | Ponyo <sub>tt0876563</sub> | Movie | 2008 | 101 | 7.6 | Masters, Anime film, Comedy: animated, Easy watch |
 | Possum <sub>tt6081670</sub> | Movie | 2018 | 85 | 5.8 | Mystery, Horror, Cult, Low-rated |
 | Prisoners <sub>tt1392214</sub> | Movie | 2013 | 153 | 8.2 | Top rated, Masters, Crime, Mystery |
+| Project Hail Mary <sub>tt12042730</sub> | Movie | 2026 | 156 | 8.2 | Top rated, Sci-fi, Space, Comedy: feel-good, Easy watch, New |
 | Puparia <sub>tt13680598</sub> | Short | 2020 | 3 | 7.4 | Short films, Quick bites, Anime |
 | Ramayana: The Legend of Prince Rama <sub>tt0259534</sub> | Movie | 1993 | 135 | 9.1 | Top rated, Anime film |
 | Rashomon <sub>tt0042876</sub> | Movie | 1950 | 88 | 8.1 | Top rated, Masters, Under 100 min, Crime, Mystery, Japanese, Samurai, Early classic |
@@ -2556,6 +2581,7 @@ All 431 titles with the sections they appear in.
 | WarGames <sub>tt0086567</sub> | Movie | 1983 | 114 | 7.1 | Sci-fi, Action, Crime, Tech |
 | Watership Down <sub>tt0078480</sub> | Movie | 1978 | 92 | 7.5 | Animated film |
 | Werwulf <sub>tt35514120</sub> | Movie | 2026 | 120 | — | Horror, New |
+| What We Do in the Shadows (S) <sub>tt7908628</sub> | TV Series | 2019 | 30/ep | 8.5 | Short episodes, Comedy (short), Horror (short), Easy watch |
 | Where the Buffalo Roam <sub>tt0081748</sub> | Movie | 1980 | 99 | 6.5 | Biopic, Comedy: absurd, Cult |
 | Wild Strawberries <sub>tt0050986</sub> | Movie | 1957 | 92 | 8.1 | Top rated, Masters, Under 100 min, Drama, European, Early classic |
 | Wings of Desire <sub>tt0093191</sub> | Movie | 1987 | 128 | 7.9 | Masters, Drama, Fantasy, European |
@@ -2573,7 +2599,7 @@ All 431 titles with the sections they appear in.
 
 [↑ Back to contents](#contents)
 
-- **Comedy, under an hour:** What We Do in the Shadows (S) or Parks and Recreation (S). They're easy to watch two episodes back to back.
+- **Comedy, under an hour:** What We Do in the Shadows (S). It's easy to watch two episodes back to back.
 - **Dark and intense, under an hour:** Berserk (S) or Castlevania (S).
 - **Something you can finish completely:** Rurouni Kenshin: Trust & Betrayal (S) (4 × 30 min) or Paranoia Agent (S).
 - **Short films in one hour:** La Jetée (28 min), 8 Minutes (13) and Room 8 (7).

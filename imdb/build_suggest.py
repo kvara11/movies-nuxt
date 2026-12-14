@@ -516,11 +516,11 @@ for heading, tag, keys in COMEDY_GROUPS:
 section("➕ More comedies", "Comedy: more",
         [r for r in movies if has(r, "Comedy") and id(r) not in grouped])
 h("## 🎯 Comedy picks by mood\n")
-h("- **You want to laugh out loud:** Airplane!, then Monty Python and the Holy Grail.")
+h("- **You want to laugh out loud:** Airplane!.")
 h("- **You want something clever:** Kumaré, Wag the Dog or The King of Comedy.")
 h("- **You want something chaotic and joyful:** Black Cat, White Cat.")
 h("- **You want something warm:** Roman Holiday, Robot Dreams, Walter Mitty or Project Hail Mary.")
-h("- **You have only an hour:** two episodes of What We Do in the Shadows (S) or Parks and Recreation (S).\n")
+h("- **You have only an hour:** two episodes of What We Do in the Shadows (S).\n")
 
 # ---- Part 6 country/style
 h("---\n\n# 🌍 Part 6: By country and style\n")
@@ -570,7 +570,7 @@ h("")
 
 # ---- Part 9
 h("---\n\n# 💡 Part 9: Top picks\n")
-h("- **Comedy, under an hour:** What We Do in the Shadows (S) or Parks and Recreation (S). They're easy to watch two episodes back to back.")
+h("- **Comedy, under an hour:** What We Do in the Shadows (S). It's easy to watch two episodes back to back.")
 h("- **Dark and intense, under an hour:** Berserk (S) or Castlevania (S).")
 h("- **Something you can finish completely:** Rurouni Kenshin: Trust & Betrayal (S) (4 × 30 min) or Paranoia Agent (S).")
 h("- **Short films in one hour:** La Jetée (28 min), 8 Minutes (13) and Room 8 (7).")
