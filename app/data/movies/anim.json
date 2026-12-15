@@ -447,5 +447,23 @@
     "imdbId": "tt28093628",
     "language": "English",
     "country": "United States"
+  },
+  {
+    "id": 663,
+    "title": "Perfect Blue",
+    "year": "1998",
+    "genre": [
+      "Animation",
+      "Crime",
+      "Drama"
+    ],
+    "director": "Satoshi Kon",
+    "duration": "82 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjkyZjY1OWItNjYyNC00ZjlhLTgwOTAtMGNiYTFmYTNmZDI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "description": "Mima leaves the idol group CHAM, in order to pursue her dream as an actress. Mima climbs up the rocky road to success by performing as rape victims and posing nude for magazines, but is haunted by her reflections of the past.",
+    "imdb": "8.0",
+    "imdbId": "tt0156887",
+    "language": "Japanese, English",
+    "country": "Japan"
   }
 ]
