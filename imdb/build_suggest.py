@@ -28,6 +28,10 @@ APPROX_RUNTIME = {
 # Nicer display names
 ALIAS = {
     "Kumare": "Kumaré",
+    "Falling Leaves": "Falling Leaves (Giorgobistve)",
+    "Pastorale": "Pastorale (Pastorali)",
+    "The Human Condition I: No Greater Love": "The Human Condition I",
+    "Nausicaä of the Valley of the Wind": "Nausicaä of the Valley of the Wind",
     "Jamon Jamon": "Jamón Jamón",
     "Tetri bairagebi": "Tetri bairagebi (White Flags)",
     "Didi mtsvane veli": "Didi mtsvane veli (The Great Green Valley)",
@@ -61,7 +65,20 @@ NOTES = {
     "The Color of Pomegranates": "Armenian film by Tbilisi-born Sergei Parajanov",
     "Cosmos": "Carl Sagan, 1980",
     "For All Mankind": "Alternate-history space race",
-    "Project Hail Mary": "Andy Weir adaptation",
+    "Monster": "Naoki Urasawa thriller, 74 eps",
+    "Belladonna of Sadness": "Psychedelic 1973 art anime (adult themes)",
+    "Cowboy Bebop: The Movie": "Space-western noir (Shin'ichirō Watanabe)",
+    "Nausicaä of the Valley of the Wind": "Hayao Miyazaki, the film before Ghibli",
+    "The Human Condition I: No Greater Love": "Part 1 of Kobayashi's 9-hour war trilogy",
+    "Falling Leaves": "Otar Iosseliani's debut feature",
+    "Pastorale": "Otar Iosseliani",
+    "This Is Spinal Tap": "Rock mockumentary (Rob Reiner)",
+    "The Rutles: All You Need Is Cash": "Beatles mockumentary (Eric Idle)",
+    "CB4": "Hip-hop parody (Chris Rock)",
+    "Black Dynamite": "Blaxploitation parody",
+    "MacGruber": "MacGyver parody",
+    "Alien Gods": "Ancient-aliens documentary",
+    "Loki": "Marvel",
     "First Man": "Neil Armstrong biopic",
     "Into the West": "Spielberg-produced frontier saga",
     "The Gunfighter": "Gregory Peck classic",
@@ -140,7 +157,11 @@ def has(r, *gs):
 
 def name(r):
     n = ALIAS.get(r["Title"], r["Title"])
-    return n + " (S)" if r["series"] else n
+    if r["series"]:
+        n += " (S)"
+    if "Animation" in r["genres"]:
+        n += " (A)"
+    return n
 
 
 def mins(r):
@@ -221,7 +242,8 @@ ANIME = set(map(id, pick([
     "Redline", "Angel's Egg", "Jin-Roh: The Wolf Brigade", "Metropolis|2001", "The Cat Returns",
     "Patlabor: The Movie", "Genius Party Beyond", "The Girl from the Other Side",
     "Demon City Shinjuku", "The Laws of the Sun", "Ramayana: The Legend of Prince Rama",
-    "Puparia",
+    "Puparia", "Monster", "Belladonna of Sadness", "Cowboy Bebop: The Movie",
+    "Nausicaä of the Valley of the Wind",
 ])))
 is_anime = lambda r: id(r) in ANIME
 
@@ -232,6 +254,7 @@ SPACE = set(map(id, pick([
     "Armageddon", "Star Trek", "Event Horizon", "High Life", "Fantastic Planet",
     "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem", "On the Silver Globe", "Stargate",
     "Independence Day", "Arrival", "District 9", "Planet of the Apes", "Alien: Earth",
+    "Cowboy Bebop: The Movie", "Space Station 76", "Alien Gods",
     "The Day the Earth Stood Still", "Mickey 17", "Last Sentinel",
 ])))
 is_space = lambda r: id(r) in SPACE
@@ -261,7 +284,7 @@ CULT = pick([
     "Heavy Metal", "Wizards", "Fire and Ice", "Under the Silver Lake", "Where the Buffalo Roam",
     "The Endless", "The Fourth Dimension", "Dante's Inferno", "A Page of Madness", "Spicy City",
     "Superjail!", "Redline", "MFKZ", "Demon City Shinjuku", "On the Silver Globe", "Irreversible",
-    "Faust|1994", "THX 1138", "The Man from Earth", "Tonite Let's All Make Love in London",
+    "Faust|1994", "THX 1138", "Belladonna of Sadness", "Black Dynamite", "The Man from Earth", "Tonite Let's All Make Love in London",
     "One + One", "More",
 ])
 
@@ -269,7 +292,7 @@ EASY = pick([
     "Parks and Recreation", "What We Do in the Shadows", "Staged", "The Studio", "Upload",
     "Airplane!", "Monty Python and the Holy Grail", "The Breakfast Club", "Stand by Me",
     "Roman Holiday", "The Secret Life of Walter Mitty", "That Thing You Do!", "Independence Day",
-    "Armageddon", "Star Trek", "Project Hail Mary", "Glass Onion", "Stripes", "¡Three Amigos!",
+    "Armageddon", "Star Trek", "Project Hail Mary", "This Is Spinal Tap", "Loki", "Glass Onion", "Stripes", "¡Three Amigos!",
     "Vacation Friends", "Isle of Dogs", "Ponyo", "Castle in the Sky", "Robot Dreams", "Flow",
     "Kubo and the Two Strings", "Coraline", "Blade", "Face/Off", "A Night at the Roxbury",
     "A Series of Unfortunate Events", "The Darjeeling Limited", "Stargate", "The Cat Returns",
@@ -278,7 +301,8 @@ EASY = pick([
 
 GEORGIAN = pick([
     "8 Minutes", "Tetri bairagebi", "Alaverdoba", "Rezo", "Mediator", "Didi mtsvane veli",
-    "Maradisobis kanoni", "Dakarguli samotkhe", "Martokhela monadire",
+    "Maradisobis kanoni", "Dakarguli samotkhe", "Martokhela monadire", "Falling Leaves",
+    "Pastorale",
 ])
 GEORGIAN_RELATED = pick(["The Color of Pomegranates"])
 
@@ -287,6 +311,7 @@ JAPAN_LIVE = pick([
     "The Ballad of Narayama", "Pastoral: To Die in the Country",
     "Lone Wolf and Cub: Sword of Vengeance", "Battle Royale", "A Page of Madness",
     "Samurai Fiction", "Tetsuo: The Iron Man", "In the Realm of the Senses",
+    "The Human Condition I: No Greater Love",
 ])
 JAPAN_ABOUT = pick([
     "Mishima: A Life in Four Chapters", "Hiroshima Mon Amour", "Kubo and the Two Strings",
@@ -338,15 +363,17 @@ MASTERS = [
     "Terry Gilliam", "Jean-Luc Godard", "Martin Scorsese", "Alejandro Jodorowsky",
     "Denis Villeneuve", "Guillermo del Toro", "David Cronenberg", "Wes Anderson", "Spike Lee",
     "Sidney Lumet", "William Wyler", "Stanley Kubrick", "Lars von Trier", "Tomm Moore",
-    "Mamoru Oshii", "Ralph Bakshi", "Roland Emmerich",
+    "Mamoru Oshii", "Ralph Bakshi", "Roland Emmerich", "Otar Iosseliani", "Masaki Kobayashi",
+    "Ridley Scott", "Rob Reiner",
 ]
 
 COMEDY_GROUPS = [
     ("🏆 Classic and cult comedies", "Comedy: classic", [
         "Monty Python and the Holy Grail", "Black Cat, White Cat", "Roman Holiday", "La Dolce Vita",
         "The Breakfast Club", "The Artist", "Airplane!", "O Lucky Man!", "Dakarguli samotkhe",
-        "Stripes", "¡Three Amigos!", "Short Cuts"]),
-    ("🗞 Satire", "Comedy: satire", [
+        "Stripes", "¡Three Amigos!", "Short Cuts", "This Is Spinal Tap"]),
+    ("🗞 Satire and parody", "Comedy: satire", [
+        "This Is Spinal Tap", "The Rutles: All You Need Is Cash", "Black Dynamite", "CB4", "MacGruber",
         "Network", "The King of Comedy", "Kumare", "Triangle of Sadness", "Vice", "Wag the Dog",
         "Eddington", "The Onion Movie", "Bardo: False Chronicle of a Handful of Truths"]),
     ("🌀 Absurd, surreal and quirky", "Comedy: absurd", [
@@ -354,7 +381,7 @@ COMEDY_GROUPS = [
         "The Science of Sleep", "The Darjeeling Limited", "De vliegende Hollander", "Samurai Fiction",
         "The Adventures of Baron Munchausen", "Bottle Rocket", "Frank", "Slaughterhouse-Five",
         "Mickey 17", "Vampire's Kiss", "The Fourth Dimension", "Where the Buffalo Roam",
-        "Alphaville", "The Brothers Grimm"]),
+        "Alphaville", "The Brothers Grimm", "Space Station 76"]),
     ("🔪 Dark and crime comedies", "Comedy: dark", [
         "Do the Right Thing", "Go", "Glass Onion", "To Die For", "Bon Cop Bad Cop",
         "The Death of Dick Long", "Jamon Jamon", "Burke and Hare", "Carnal Knowledge",
@@ -380,6 +407,7 @@ h("# IMDb Watchlist: What to Watch\n")
 h(f"Built from `imdb-watchlist.csv` on {date.today().isoformat()}: **{len(rows)} titles** "
   f"({len(movies)} movies, {len(series)} series, {len(shorts)} shorts and short TV specials).\n")
 h("- **(S)** after a title means it's a **series** (or mini-series). Its length is **per episode**.")
+h("- **(A)** means it's **animated** (anime or any other animation). No (A) means live action.")
 h("- \"~\" means IMDb lists no runtime; the value is the usual episode length.")
 h("- **Bold** titles are rated 8.0 or higher. \"Few votes\" means under 1,000 IMDb votes, so the rating is less reliable.")
 h("- A title can appear in several sections. The **📋 A–Z index** at the end lists every title once.")
@@ -387,6 +415,16 @@ h("- To refresh after a new export: `python3 build_suggest.py`\n")
 
 h('<a id="contents"></a>\n\n## Contents\n')
 h("{{TOC}}")
+
+def pick_line(label, titles, joiner=" or ", suffix=""):
+    """One bullet of picks, using only titles that are still on the watchlist."""
+    present = [r for r in (next((x for x in rows if x["Title"] == t), None) for t in titles) if r]
+    if not present:
+        return
+    names = [f"{name(r)} ({rating(r)}, {mins(r)})" for r in present]
+    text = names[0] if len(names) == 1 else ", ".join(names[:-1]) + joiner + names[-1]
+    h(f"- **{label}:** {text}.{suffix}")
+
 
 # ---- Part 1
 h("---\n\n# ⏱ Part 1: Under an hour\n")
@@ -516,11 +554,13 @@ for heading, tag, keys in COMEDY_GROUPS:
 section("➕ More comedies", "Comedy: more",
         [r for r in movies if has(r, "Comedy") and id(r) not in grouped])
 h("## 🎯 Comedy picks by mood\n")
-h("- **You want to laugh out loud:** Airplane!.")
-h("- **You want something clever:** Kumaré, Wag the Dog or The King of Comedy.")
-h("- **You want something chaotic and joyful:** Black Cat, White Cat.")
-h("- **You want something warm:** Roman Holiday, Robot Dreams, Walter Mitty or Project Hail Mary.")
-h("- **You have only an hour:** two episodes of What We Do in the Shadows (S).\n")
+pick_line("You want to laugh out loud", ["Airplane!", "Monty Python and the Holy Grail", "This Is Spinal Tap"])
+pick_line("You want something clever", ["Kumare", "Wag the Dog", "The King of Comedy"])
+pick_line("You want a parody", ["Black Dynamite", "The Rutles: All You Need Is Cash", "CB4"])
+pick_line("You want something warm", ["Roman Holiday", "Robot Dreams", "The Secret Life of Walter Mitty"])
+pick_line("You have only an hour", ["Staged", "The Studio", "What We Do in the Shadows", "Parks and Recreation"],
+          suffix=" Two episodes fit.")
+h("")
 
 # ---- Part 6 country/style
 h("---\n\n# 🌍 Part 6: By country and style\n")
@@ -570,13 +610,15 @@ h("")
 
 # ---- Part 9
 h("---\n\n# 💡 Part 9: Top picks\n")
-h("- **Comedy, under an hour:** What We Do in the Shadows (S). It's easy to watch two episodes back to back.")
-h("- **Dark and intense, under an hour:** Berserk (S) or Castlevania (S).")
-h("- **Something you can finish completely:** Rurouni Kenshin: Trust & Betrayal (S) (4 × 30 min) or Paranoia Agent (S).")
-h("- **Short films in one hour:** La Jetée (28 min), 8 Minutes (13) and Room 8 (7).")
-h("- **New on your list, for a free evening:** Project Hail Mary (8.2) or Arrival (7.9).")
-h("- **A great film under 100 minutes:** Grave of the Fireflies, Paths of Glory, Rashomon or Persona.")
-h("- **A masterpiece when you have 3 hours:** Solaris, Stalker or La Dolce Vita.")
+pick_line("Comedy, under an hour", ["Staged", "The Studio", "What We Do in the Shadows", "Parks and Recreation"],
+          suffix=" Two episodes fit in an hour.")
+pick_line("Dark and intense, under an hour", ["Monster", "Berserk", "Castlevania"])
+pick_line("Something you can finish completely", ["Rurouni Kenshin: Trust & Betrayal", "Paranoia Agent"])
+pick_line("Short films in one hour", ["La Jetée", "8 Minutes", "Room 8"], joiner=" and ")
+pick_line("Newly added, for a free evening", ["Nausicaä of the Valley of the Wind", "Cowboy Bebop: The Movie",
+          "This Is Spinal Tap", "Falling Leaves"])
+pick_line("A great film under 100 minutes", ["Grave of the Fireflies", "Paths of Glory", "Persona", "Falling Leaves"])
+pick_line("A masterpiece when you have 3 hours", ["Solaris", "Stalker", "La Dolce Vita", "The Human Condition I: No Greater Love"])
 
 # ---------------------------------------------------------------- clickable contents
 # Every heading gets an explicit HTML anchor, so links work in GitHub, VS Code and most viewers.
@@ -738,5 +780,6 @@ q.addEventListener('input', () => {
 </script></body></html>
 """
 
-open(HTML_PATH, "w", encoding="utf-8").write(PAGE.replace("{{BODY}}", md_to_html(text)))
-print(f"Wrote {HTML_PATH}")
+if "--html" in sys.argv:  # optional web version: python3 build_suggest.py --html
+    open(HTML_PATH, "w", encoding="utf-8").write(PAGE.replace("{{BODY}}", md_to_html(text)))
+    print(f"Wrote {HTML_PATH}")
