@@ -108,6 +108,8 @@ Titles I want to remember and keep. Not sorted, just in the order I added them.
 |---|---|---|---|---|
 | 6.5 | Swordfish <sub>tt0244244</sub> | 2001 | 99 | Dominic Sena |
 | 6.7 | Kalifornia <sub>tt0107302</sub> | 1993 | 117 | Dominic Sena |
+| 7.1 | Narc <sub>tt0272207</sub> | 2002 | 105 | Joe Carnahan |
+| 8.5 | **Cinema Paradiso** <sub>tt0095765</sub> | 1988 | 174 | Giuseppe Tornatore |
 | 8.5 | **Samurai Champloo (S) (A)** <sub>tt0423731</sub> | 2004 | 24/ep | Shinichirō Watanabe (Cowboy Bebop) · 26 episodes, 2004–2005 |
 
 ---
@@ -2251,7 +2253,7 @@ All 434 titles with the sections they appear in.
 | Castlevania (S) (A) <sub>tt6517102</sub> | TV Series | 2017 | 23/ep | 8.3 | Short episodes, Adventure (short), Animation (short), Horror (short) |
 | Castlevania: Nocturne (S) (A) <sub>tt14833612</sub> | TV Series | 2023 | 30/ep | 7.5 | Short episodes, Adventure (short), Animation (short), Horror (short) |
 | CB4 <sub>tt0106500</sub> | Movie | 1993 | 89 | 6.3 | Music, Comedy: satire |
-| Cinema Paradiso <sub>tt0095765</sub> | Movie | 1988 | 174 | 8.5 | Top rated, Drama, European |
+| Cinema Paradiso <sub>tt0095765</sub> | Movie | 1988 | 174 | 8.5 | My collection, Top rated, Drama, European |
 | Citizenfour (D) <sub>tt4044364</sub> | Movie | 2014 | 114 | 8.0 | Top rated, Biopic, Tech, Documentary |
 | Conclave <sub>tt20215234</sub> | Movie | 2024 | 120 | 7.4 | Crime, New |
 | Contempt <sub>tt0057345</sub> | Movie | 1963 | 102 | 7.4 | Masters, Drama, European |
@@ -2396,7 +2398,7 @@ All 434 titles with the sections they appear in.
 | More <sub>tt0064694</sub> | Movie | 1969 | 112 | 6.4 | Crime, Drama, European, Cult |
 | Moses the Lawgiver (S) <sub>tt0072547</sub> | TV Mini Series | 1974 | 360/ep | 6.1 | Epics, Historical, Mini-series, Long episodes |
 | Mulholland Drive <sub>tt0166924</sub> | Movie | 2001 | 147 | 7.9 | Masters, Crime, Mystery |
-| Narc <sub>tt0272207</sub> | Movie | 2002 | 105 | 7.1 | Crime, Mystery |
+| Narc <sub>tt0272207</sub> | Movie | 2002 | 105 | 7.1 | My collection, Crime, Mystery |
 | Nausicaä of the Valley of the Wind (A) <sub>tt0087544</sub> | Movie | 1984 | 117 | 8.0 | Top rated, Masters, Sci-fi, Anime film |
 | Neo Tokyo (A) <sub>tt0185481</sub> | Movie | 1987 | 50 | 7.0 | Under-1h features, Adventure (short), Anime, Futuristic (short), Horror (short), Sci-fi, Horror, Anime film |
 | Network <sub>tt0074958</sub> | Movie | 1976 | 121 | 8.0 | Top rated, Masters, Drama, Comedy: satire |

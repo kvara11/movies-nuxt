@@ -121,6 +121,8 @@ EXTRA_ROWS = [
 COLLECTION = [
     {"Const": "tt0244244"},  # Swordfish
     {"Const": "tt0107302"},  # Kalifornia
+    {"Const": "tt0272207"},  # Narc
+    {"Const": "tt0095765"},  # Cinema Paradiso
     {"Const": "tt0423731", "Title": "Samurai Champloo", "Original Title": "Samurai Champloo",
      "Title Type": "TV Series", "IMDb Rating": "8.5", "Runtime (mins)": "24", "Year": "2004",
      "Genres": "Animation, Action, Adventure", "Num Votes": "130000", "Directors": "",
