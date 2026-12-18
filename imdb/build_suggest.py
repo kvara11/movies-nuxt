@@ -115,6 +115,18 @@ EXTRA_ROWS = [
      "note": "Anthology: each season is a standalone story (2014–2024) · added manually"},
 ]
 
+# My collection: titles to remember/keep, listed by IMDb ID. Titles that are in the
+# CSV use its data. Titles that aren't need their details written here, and they
+# appear only in this section, not in the watchlist categories.
+COLLECTION = [
+    {"Const": "tt0244244"},  # Swordfish
+    {"Const": "tt0107302"},  # Kalifornia
+    {"Const": "tt0423731", "Title": "Samurai Champloo", "Original Title": "Samurai Champloo",
+     "Title Type": "TV Series", "IMDb Rating": "8.5", "Runtime (mins)": "24", "Year": "2004",
+     "Genres": "Animation, Action, Adventure", "Num Votes": "130000", "Directors": "",
+     "note": "Shinichirō Watanabe (Cowboy Bebop) · 26 episodes, 2004–2005"},
+]
+
 # ---------------------------------------------------------------- load
 rows = list(csv.DictReader(open(CSV_PATH, encoding="utf-8")))
 _consts = {r["Const"] for r in rows}
@@ -123,8 +135,15 @@ for extra in EXTRA_ROWS:
         rows.append(dict(extra))
         if extra.get("note"):
             NOTES.setdefault(extra["Title"], extra["note"])
-for r in rows:
+# Real documentaries that IMDb doesn't tag as Documentary (by IMDb ID)
+DOC_EXTRA = {
+    "tt0104706",  # Lessons of Darkness (Herzog, 1992): IMDb tags it only "War"
+}
+
+def prep(r):
     r["genres"] = [g.strip() for g in r["Genres"].split(",") if g.strip()]
+    if r["Const"] in DOC_EXTRA and "Documentary" not in r["genres"]:
+        r["genres"].append("Documentary")
     r["rt"] = int(r["Runtime (mins)"]) if r["Runtime (mins)"] else APPROX_RUNTIME.get(r["Title"])
     r["approx"] = not r["Runtime (mins)"] and r["Title"] in APPROX_RUNTIME
     r["rating"] = float(r["IMDb Rating"]) if r["IMDb Rating"] else None
@@ -134,6 +153,10 @@ for r in rows:
     r["movie"] = r["Title Type"] in MOVIE_TYPES and not (r["rt"] and r["rt"] <= 40)
     r["short"] = not r["series"] and not r["movie"]
     r["sections"] = []
+
+
+for r in rows:
+    prep(r)
 
 missing = []
 
@@ -161,6 +184,8 @@ def name(r):
         n += " (S)"
     if "Animation" in r["genres"]:
         n += " (A)"
+    if "Documentary" in r["genres"]:
+        n += " (D)"
     return n
 
 
@@ -408,6 +433,7 @@ h(f"Built from `imdb-watchlist.csv` on {date.today().isoformat()}: **{len(rows)}
   f"({len(movies)} movies, {len(series)} series, {len(shorts)} shorts and short TV specials).\n")
 h("- **(S)** after a title means it's a **series** (or mini-series). Its length is **per episode**.")
 h("- **(A)** means it's **animated** (anime or any other animation). No (A) means live action.")
+h("- **(D)** means it's a **documentary**.")
 h("- \"~\" means IMDb lists no runtime; the value is the usual episode length.")
 h("- **Bold** titles are rated 8.0 or higher. \"Few votes\" means under 1,000 IMDb votes, so the rating is less reliable.")
 h("- A title can appear in several sections. The **📋 A–Z index** at the end lists every title once.")
@@ -425,6 +451,27 @@ def pick_line(label, titles, joiner=" or ", suffix=""):
     text = names[0] if len(names) == 1 else ", ".join(names[:-1]) + joiner + names[-1]
     h(f"- **{label}:** {text}.{suffix}")
 
+
+# ---- Part 0: my collection
+h("---\n\n# 💾 Part 0: My collection\n")
+h("Titles I want to remember and keep. Not sorted, just in the order I added them.\n")
+by_const = {r["Const"]: r for r in rows}
+h("| Rating | Title | Year | Min | Notes |")
+h("|---|---|---|---|---|")
+for c in COLLECTION:
+    r = by_const.get(c["Const"])
+    if r is None:
+        if "Title" not in c:
+            print(f"Collection: {c['Const']} is not in the CSV and has no details, skipped", file=sys.stderr)
+            continue
+        r = dict(c); prep(r)
+        if c.get("note"):
+            NOTES.setdefault(r["Title"], c["note"])
+    elif "My collection" not in r["sections"]:
+        r["sections"].append("My collection")
+    t = f"**{name(r)}**" if r["rating"] and r["rating"] >= 8.0 else name(r)
+    h(f"| {rating(r)} | {t} {imdb_id(r)} | {r['Year']} | {mins(r)} | {note(r)} |")
+h("")
 
 # ---- Part 1
 h("---\n\n# ⏱ Part 1: Under an hour\n")

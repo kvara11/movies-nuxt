@@ -1,9 +1,10 @@
 # IMDb Watchlist: What to Watch
 
-Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 series, 17 shorts and short TV specials).
+Built from `imdb-watchlist.csv` on 2026-12-18: **434 titles** (330 movies, 87 series, 17 shorts and short TV specials).
 
 - **(S)** after a title means it's a **series** (or mini-series). Its length is **per episode**.
 - **(A)** means it's **animated** (anime or any other animation). No (A) means live action.
+- **(D)** means it's a **documentary**.
 - "~" means IMDb lists no runtime; the value is the usual episode length.
 - **Bold** titles are rated 8.0 or higher. "Few votes" means under 1,000 IMDb votes, so the rating is less reliable.
 - A title can appear in several sections. The **📋 A–Z index** at the end lists every title once.
@@ -13,6 +14,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 
 ## Contents
 
+- [**💾 Part 0: My collection**](#part-0-my-collection)
 - [**⏱ Part 1: Under an hour**](#part-1-under-an-hour)
   - [🎯 Short-episode series (20–30 min, so 2 episodes ≈ 1 hour)](#short-episode-series-20-30-min-so-2-episodes-1-hour)
   - [🐇 Very short series (under 20 min per episode)](#very-short-series-under-20-min-per-episode)
@@ -94,6 +96,22 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 
 ---
 
+<a id="part-0-my-collection"></a>
+
+# 💾 Part 0: My collection
+
+[↑ Back to contents](#contents)
+
+Titles I want to remember and keep. Not sorted, just in the order I added them.
+
+| Rating | Title | Year | Min | Notes |
+|---|---|---|---|---|
+| 6.5 | Swordfish <sub>tt0244244</sub> | 2001 | 99 | Dominic Sena |
+| 6.7 | Kalifornia <sub>tt0107302</sub> | 1993 | 117 | Dominic Sena |
+| 8.5 | **Samurai Champloo (S) (A)** <sub>tt0423731</sub> | 2004 | 24/ep | Shinichirō Watanabe (Cowboy Bebop) · 26 episodes, 2004–2005 |
+
+---
+
 <a id="part-1-under-an-hour"></a>
 
 # ⏱ Part 1: Under an hour
@@ -136,7 +154,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | 7.5 | Castlevania: Nocturne (S) (A) <sub>tt14833612</sub> | 2023 | 30/ep | Animation, Action, Adventure |
 | 7.4 | Record of the Lodoss War (S) (A) <sub>tt0100044</sub> | 1990 | 25/ep | Animation, Action, Adventure |
 | 7.4 | Golgo 13 (S) (A) <sub>tt1166871</sub> | 2008 | ~24/ep | Animation, Action, Adventure · few votes |
-| 7.3 | Ancient Apocalypse (S) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
+| 7.3 | Ancient Apocalypse (S) (D) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
 | 7.1 | Sex & Drugs & Rock & Roll (S) <sub>tt3594982</sub> | 2015 | 21/ep | Comedy, Music |
 | 7.0 | Ninja Kamui (S) (A) <sub>tt28480255</sub> | 2024 | 23/ep | Modern-day ninja |
 | 6.8 | Splinter Cell: Deathwatch (S) (A) <sub>tt12809802</sub> | 2025 | 25/ep | Animation, Action, Adventure |
@@ -186,9 +204,9 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 8.0 | **Alaverdoba** <sub>tt0174452</sub> | 1962 | 50 | Giorgi Shengelaia · few votes |
-| 7.9 | Lessons of Darkness <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
 | 7.3 | Kizumonogatari Part 1: Tekketsu (A) <sub>tt3138698</sub> | 2016 | 64 | Tatsuya Oishi, Akiyuki Shinbō |
 | 7.2 | The Blood of a Poet <sub>tt0021331</sub> | 1932 | 55 | Jean Cocteau |
 | 7.0 | Neo Tokyo (A) <sub>tt0185481</sub> | 1987 | 50 | Yoshiaki Kawajiri, Rintarō, Katsuhiro Ōtomo |
@@ -200,7 +218,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 9.3 | **The Wire (S)** <sub>tt0306414</sub> | 2002 | 60/ep | Crime, Drama, Thriller |
-| 9.3 | **Cosmos (S)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
+| 9.3 | **Cosmos (S) (D)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
 | 8.8 | **Fargo (S)** <sub>tt2802850</sub> | 2014 | 60/ep | Crime, Drama, Thriller |
 | 8.8 | **Succession (S)** <sub>tt7660850</sub> | 2018 | 60/ep | Comedy, Drama |
 | 8.7 | **Invincible (S) (A)** <sub>tt6741278</sub> | 2021 | 50/ep | Animation, Action, Adventure |
@@ -222,7 +240,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | 8.1 | **For All Mankind (S)** <sub>tt7772588</sub> | 2019 | 60/ep | Alternate-history space race |
 | 8.1 | **Pluto (S) (A)** <sub>tt26737616</sub> | 2023 | 62/ep | Animation, Action, Drama |
 | 8.0 | **The Orville (S)** <sub>tt5691552</sub> | 2017 | 45/ep | Adventure, Comedy, Sci-Fi |
-| 8.0 | **Rise of Empires: Ottoman (S)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
+| 8.0 | **Rise of Empires: Ottoman (S) (D)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
 | 7.9 | The Man in the High Castle (S) <sub>tt1740299</sub> | 2015 | 60/ep | Drama, Sci-Fi, Thriller |
 | 7.9 | The Spy (S) <sub>tt5952634</sub> | 2019 | 60/ep | Biography, Drama, History |
 | 7.9 | The Billion Dollar Code (S) <sub>tt15392100</sub> | 2021 | 60/ep | Biography, Crime, Drama |
@@ -232,7 +250,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | 7.5 | Cyber City Oedo 808 (S) (A) <sub>tt0220218</sub> | 1990 | 40/ep | 90s cyberpunk OVA, 3 eps |
 | 7.4 | Halston (S) <sub>tt9569546</sub> | 2021 | 45/ep | Biography, Drama |
 | 7.4 | The Playlist (S) <sub>tt11564258</sub> | 2022 | 50/ep | Biography, Drama, Music |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
 | 7.3 | Moon Knight (S) <sub>tt10234724</sub> | 2022 | 50/ep | Action, Adventure, Fantasy |
 | 7.2 | Electric Dreams (S) <sub>tt5711280</sub> | 2017 | 60/ep | Drama, Sci-Fi |
 | 7.1 | Alien: Earth (S) <sub>tt13623632</sub> | 2025 | 55/ep | Drama, Horror, Sci-Fi |
@@ -284,7 +302,7 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 7.8 | Interstella 5555 (A) <sub>tt0368667</sub> | 2003 | 68 | Daisuke Nishio, Hirotoshi Rissen, Kazuhisa Takenouchi |
-| 7.8 | Sigur Rós: Inni <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
+| 7.8 | Sigur Rós: Inni (D) <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
 | 7.6 | Fantastic Planet (A) <sub>tt0070544</sub> | 1973 | 72 | René Laloux |
 | 7.5 | The Red Turtle (A) <sub>tt3666024</sub> | 2016 | 80 | Michael Dudok de Wit |
 | 7.5 | The Secret of Kells (A) <sub>tt0485601</sub> | 2009 | 75 | Tomm Moore, Nora Twomey |
@@ -296,12 +314,12 @@ Built from `imdb-watchlist.csv` on 2026-12-16: **434 titles** (330 movies, 87 se
 | 7.1 | The Cat Returns (A) <sub>tt0347618</sub> | 2002 | 75 | Hiroyuki Morita |
 | 7.1 | Dante's Inferno <sub>tt0002130</sub> | 1911 | 71 | Francesco Bertolini, Adolfo Padovan, Giuseppe de Liguoro |
 | 6.9 | Tetsuo: The Iron Man <sub>tt0096251</sub> | 1989 | 67 | Shin'ya Tsukamoto |
-| 6.9 | Tonite Let's All Make Love in London <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
+| 6.9 | Tonite Let's All Make Love in London (D) <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
 | 6.8 | The Girl from the Other Side (A) <sub>tt14228078</sub> | 2022 | 70 | Yûtarô Kubo |
 | 6.6 | Everybody Rides the Carousel (A) <sub>tt0220450</sub> | 1976 | 72 | John Hubley · few votes |
 | 6.3 | Wizards (A) <sub>tt0076929</sub> | 1977 | 80 | Ralph Bakshi |
 | 5.5 | Begotten <sub>tt0101420</sub> | 1989 | 72 | E. Elias Merhige |
-| 4.6 | Alien Gods <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
+| 4.6 | Alien Gods (D) <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
 
 ---
 
@@ -330,7 +348,7 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.0 | **The Orville (S)** <sub>tt5691552</sub> | 2017 | 45/ep | Adventure, Comedy, Sci-Fi |
 | 8.0 | **The Studio (S)** <sub>tt23649128</sub> | 2025 | 30/ep | Comedy, Drama |
 | 8.0 | **Golden Boy (S) (A)** <sub>tt0159145</sub> | 1995 | 28/ep | Comedy, 6 eps |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 7.9 | Alternatino with Arturo Castro (S) <sub>tt8548866</sub> | 2019 | ~22/ep | Comedy · few votes |
 | 7.8 | Creature Commandos (S) (A) <sub>tt26545355</sub> | 2024 | 23/ep | Animation, Action, Adventure |
 | 7.8 | Star vs. the Forces of Evil (S) (A) <sub>tt2758770</sub> | 2015 | 22/ep | Animation, Action, Adventure |
@@ -384,7 +402,7 @@ Everything here is under about an hour per sitting (per episode for series).
 | 7.5 | Blood of Zeus (S) (A) <sub>tt10009170</sub> | 2020 | 30/ep | Animation, Action, Adventure |
 | 7.5 | Castlevania: Nocturne (S) (A) <sub>tt14833612</sub> | 2023 | 30/ep | Animation, Action, Adventure |
 | 7.5 | Cyber City Oedo 808 (S) (A) <sub>tt0220218</sub> | 1990 | 40/ep | 90s cyberpunk OVA, 3 eps |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
 | 7.4 | Record of the Lodoss War (S) (A) <sub>tt0100044</sub> | 1990 | 25/ep | Animation, Action, Adventure |
 | 7.4 | Golgo 13 (S) (A) <sub>tt1166871</sub> | 2008 | ~24/ep | Animation, Action, Adventure · few votes |
 | 7.3 | Moon Knight (S) <sub>tt10234724</sub> | 2022 | 50/ep | Action, Adventure, Fantasy |
@@ -438,7 +456,7 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.2 | **Final Space (S) (A)** <sub>tt6317068</sub> | 2018 | 30/ep | Animation, Action, Adventure |
 | 8.2 | **The Midnight Gospel (S) (A)** <sub>tt11639414</sub> | 2020 | 23/ep | Animation, Adventure, Comedy |
 | 8.2 | **Undone (S) (A)** <sub>tt8101850</sub> | 2019 | 30/ep | Animation, Drama, Fantasy |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 7.8 | Creature Commandos (S) (A) <sub>tt26545355</sub> | 2024 | 23/ep | Animation, Action, Adventure |
 | 7.8 | Star vs. the Forces of Evil (S) (A) <sub>tt2758770</sub> | 2015 | 22/ep | Animation, Action, Adventure |
 | 7.7 | Robot Chicken (S) (A) <sub>tt0437745</sub> | 2005 | 11/ep | Animation, Short, Adventure |
@@ -471,17 +489,17 @@ Everything here is under about an hour per sitting (per episode for series).
 | 8.4 | **Orb: On the Movements of the Earth (S) (A)** <sub>tt33044444</sub> | 2024 | ~24/ep | Astronomy and heresy, 15th c. |
 | 8.3 | **One Hundred Years of Solitude (S)** <sub>tt9892936</sub> | 2024 | 60/ep | Drama, Fantasy, History |
 | 8.2 | **Black Sails (S)** <sub>tt2375692</sub> | 2014 | 60/ep | Action, Adventure, Drama |
-| 8.0 | **Rise of Empires: Ottoman (S)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
+| 8.0 | **Rise of Empires: Ottoman (S) (D)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
 | 8.0 | **Alaverdoba** <sub>tt0174452</sub> | 1962 | 50 | Giorgi Shengelaia · few votes |
 | 7.9 | The Man in the High Castle (S) <sub>tt1740299</sub> | 2015 | 60/ep | Drama, Sci-Fi, Thriller |
 | 7.9 | The Spy (S) <sub>tt5952634</sub> | 2019 | 60/ep | Biography, Drama, History |
 | 7.9 | The Billion Dollar Code (S) <sub>tt15392100</sub> | 2021 | 60/ep | Biography, Crime, Drama |
-| 7.9 | Lessons of Darkness <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
 | 7.7 | Shigurui: Death Frenzy (S) (A) <sub>tt1233119</sub> | 2007 | 24/ep | Brutal and realistic |
 | 7.4 | Halston (S) <sub>tt9569546</sub> | 2021 | 45/ep | Biography, Drama |
 | 7.4 | The Playlist (S) <sub>tt11564258</sub> | 2022 | 50/ep | Biography, Drama, Music |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
-| 7.3 | Ancient Apocalypse (S) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.3 | Ancient Apocalypse (S) (D) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
 | 7.1 | Frontier (S) <sub>tt4686698</sub> | 2016 | 60/ep | Adventure, Drama, History |
 
 <a id="futuristic-sci-fi-on-earth-dystopia-ai-tech"></a>
@@ -528,7 +546,7 @@ Everything here is under about an hour per sitting (per episode for series).
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 9.3 | **Cosmos (S)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
+| 9.3 | **Cosmos (S) (D)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
 | 9.0 | **Legend of the Galactic Heroes (S) (A)** <sub>tt0096633</sub> | 1988 | 25/ep | Epic space opera, 110 eps |
 | 8.7 | **Battlestar Galactica (S)** <sub>tt0407362</sub> | 2004 | 45/ep | Action, Adventure, Drama |
 | 8.6 | **Andor (S)** <sub>tt9253284</sub> | 2022 | 60/ep | Adventure, Drama, Fantasy |
@@ -598,11 +616,12 @@ Everything here is under about an hour per sitting (per episode for series).
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 9.3 | **Cosmos (S)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
-| 8.0 | **Rise of Empires: Ottoman (S)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
-| 7.3 | Ancient Apocalypse (S) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
+| 9.3 | **Cosmos (S) (D)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
+| 8.0 | **Rise of Empires: Ottoman (S) (D)** <sub>tt9244578</sub> | 2020 | 45/ep | Documentary, Drama, History |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.3 | Ancient Apocalypse (S) (D) <sub>tt22807484</sub> | 2022 | 30/ep | Lost-civilization theories (disputed by archaeologists) |
 
 <a id="arthouse-and-classics"></a>
 
@@ -611,9 +630,9 @@ Everything here is under about an hour per sitting (per episode for series).
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.2 | **La Jetée** <sub>tt0056119</sub> | 1962 | 28 | Chris Marker |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 8.0 | **Alaverdoba** <sub>tt0174452</sub> | 1962 | 50 | Giorgi Shengelaia · few votes |
-| 7.9 | Lessons of Darkness <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
 | 7.5 | Destino (A) <sub>tt0377770</sub> | 2003 | 7 | Dominique Monfery |
 | 7.3 | Orpheus and Eurydice (A) <sub>tt0245336</sub> | 1984 | 6 | Lesley Keen · few votes |
 | 7.2 | The Blood of a Poet <sub>tt0021331</sub> | 1932 | 55 | Jean Cocteau |
@@ -660,8 +679,8 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 | 8.2 | **To Kill a Mockingbird** <sub>tt0056592</sub> | 1962 | 129 | Robert Mulligan |
 | 8.2 | **The Elephant Man** <sub>tt0080678</sub> | 1980 | 124 | David Lynch |
 | 8.2 | **Metropolis** <sub>tt0017136</sub> | 1927 | 150 | Fritz Lang |
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
-| 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.2 | **Koyaanisqatsi (D)** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
 | 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.1 | **Ben-Hur** <sub>tt0052618</sub> | 1959 | 212 | William Wyler |
@@ -686,11 +705,11 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 | 8.0 | **La Strada** <sub>tt0047528</sub> | 1954 | 108 | Federico Fellini |
 | 8.0 | **Song of the Sea (A)** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
 | 8.0 | **The Tale of The Princess Kaguya (A)** <sub>tt2576852</sub> | 2013 | 137 | Isao Takahata |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
-| 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
-| 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Citizenfour (D)** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
+| 8.0 | **The Internet's Own Boy (Aaron Swartz) (D)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Barefoot Gen (A)** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 8.0 | **Alaverdoba** <sub>tt0174452</sub> | 1962 | 50 | Giorgi Shengelaia · few votes |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
 
@@ -710,7 +729,7 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 | **Hayao Miyazaki** | Castle in the Sky (A) (8.0, 124) · Nausicaä of the Valley of the Wind (A) (8.0, 117) · The Wind Rises (A) (7.8, 126) · Ponyo (A) (7.6, 101) |
 | **Isao Takahata** | Grave of the Fireflies (A) (8.5, 88) · The Tale of The Princess Kaguya (A) (8.0, 137) |
 | **Terry Gilliam** | Monty Python and the Holy Grail (8.1, 91) · Brazil (7.8, 132) · The Adventures of Baron Munchausen (7.1, 126) · The Brothers Grimm (5.9, 118) |
-| **Jean-Luc Godard** | Pierrot le fou (7.4, 110) · Contempt (7.4, 102) · Alphaville (6.9, 99) · One + One (6.2, 115) |
+| **Jean-Luc Godard** | Pierrot le fou (7.4, 110) · Contempt (7.4, 102) · Alphaville (6.9, 99) · One + One (D) (6.2, 115) |
 | **Martin Scorsese** | The Irishman (7.8, 209) · The King of Comedy (7.8, 109) · Killers of the Flower Moon (7.5, 206) |
 | **Alejandro Jodorowsky** | The Holy Mountain (7.7, 114) · El Topo (7.2, 125) |
 | **Guillermo del Toro** | The Devil's Backbone (7.3, 106) · Nightmare Alley (7.0, 150) · Cronos (6.7, 94) · Crimson Peak (6.5, 119) |
@@ -737,8 +756,8 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 |---|---|---|---|---|
 | 8.5 | **Grave of the Fireflies (A)** <sub>tt0095327</sub> | 1988 | 88 | Isao Takahata |
 | 8.4 | **Paths of Glory** <sub>tt0050825</sub> | 1957 | 88 | Stanley Kubrick |
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
-| 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.2 | **Koyaanisqatsi (D)** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
 | 8.1 | **Monty Python and the Holy Grail** <sub>tt0071853</sub> | 1975 | 91 | Terry Gilliam, Terry Jones |
 | 8.1 | **Stand by Me** <sub>tt0092005</sub> | 1986 | 89 | Rob Reiner |
 | 8.1 | **Wild Strawberries** <sub>tt0050986</sub> | 1957 | 92 | Ingmar Bergman |
@@ -747,7 +766,7 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 | 8.0 | **The 400 Blows** <sub>tt0053198</sub> | 1959 | 99 | François Truffaut |
 | 8.0 | **Pink Floyd: The Wall** <sub>tt0084503</sub> | 1982 | 95 | Alan Parker |
 | 8.0 | **Song of the Sea (A)** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
 | 8.0 | **Barefoot Gen (A)** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
 | 7.9 | This Is Spinal Tap <sub>tt0088258</sub> | 1984 | 82 | Rock mockumentary (Rob Reiner) |
@@ -760,7 +779,7 @@ The strongest feature films on the watchlist (330 movies, median length 108 min)
 | 7.8 | Flow (A) <sub>tt4772188</sub> | 2024 | 85 | Gints Zilbalodis |
 | 7.8 | Hiroshima Mon Amour <sub>tt0052893</sub> | 1959 | 90 | Alain Resnais |
 | 7.8 | Interstella 5555 (A) <sub>tt0368667</sub> | 2003 | 68 | Daisuke Nishio, Hirotoshi Rissen, Kazuhisa Takenouchi |
-| 7.8 | Sigur Rós: Inni <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
+| 7.8 | Sigur Rós: Inni (D) <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
 | 7.8 | Maradisobis kanoni (The Law of Eternity) <sub>tt0284293</sub> | 1982 | 90 | Based on Nodar Dumbadze · few votes |
 | 7.7 | Airplane! <sub>tt0080339</sub> | 1980 | 88 | Jim Abrahams, David Zucker, Jerry Zucker |
 | 7.7 | Paprika (A) <sub>tt0851578</sub> | 2006 | 90 | Satoshi Kon |
@@ -877,7 +896,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 9.3 | **Cosmos (S)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
+| 9.3 | **Cosmos (S) (D)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
 | 9.0 | **Legend of the Galactic Heroes (S) (A)** <sub>tt0096633</sub> | 1988 | 25/ep | Epic space opera, 110 eps |
 | 8.7 | **Battlestar Galactica (S)** <sub>tt0407362</sub> | 2004 | 45/ep | Action, Adventure, Drama |
 | 8.6 | **Andor (S)** <sub>tt9253284</sub> | 2022 | 60/ep | Adventure, Drama, Fantasy |
@@ -906,7 +925,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 5.5 | The Day the Earth Stood Still <sub>tt0970416</sub> | 2008 | 104 | Scott Derrickson |
 | 4.9 | Last Sentinel <sub>tt5153956</sub> | 2023 | 117 | Tanel Toom |
 | 4.9 | Space Station 76 <sub>tt2369317</sub> | 2014 | 93 | Jack Plotnick |
-| 4.6 | Alien Gods <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
+| 4.6 | Alien Gods (D) <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
 
 <a id="action-and-blockbusters"></a>
 
@@ -965,7 +984,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.0 | **Dogville** <sub>tt0276919</sub> | 2003 | 171 | Lars von Trier |
 | 8.0 | **Persona** <sub>tt0060827</sub> | 1966 | 83 | Ingmar Bergman |
 | 8.0 | **The 400 Blows** <sub>tt0053198</sub> | 1959 | 99 | François Truffaut |
-| 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
+| 8.0 | **The Internet's Own Boy (Aaron Swartz) (D)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
 | 7.9 | Mulholland Drive <sub>tt0166924</sub> | 2001 | 147 | David Lynch |
 | 7.9 | True Romance <sub>tt0108399</sub> | 1993 | 119 | Tony Scott |
@@ -1046,7 +1065,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.2 | **Prisoners** <sub>tt1392214</sub> | 2013 | 153 | Denis Villeneuve |
 | 8.2 | **The Thing** <sub>tt0084787</sub> | 1982 | 109 | John Carpenter |
 | 8.2 | **Vertigo** <sub>tt0052357</sub> | 1958 | 128 | Alfred Hitchcock |
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
 | 7.9 | Mulholland Drive <sub>tt0166924</sub> | 2001 | 147 | David Lynch |
 | 7.9 | Talk to Her <sub>tt0287467</sub> | 2002 | 112 | Pedro Almodóvar |
 | 7.9 | Notorious <sub>tt0038787</sub> | 1946 | 102 | Alfred Hitchcock |
@@ -1147,10 +1166,10 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.4 | **Paths of Glory** <sub>tt0050825</sub> | 1957 | 88 | Stanley Kubrick |
 | 8.3 | **Lawrence of Arabia** <sub>tt0056172</sub> | 1962 | 227 | David Lean |
 | 8.3 | **War and Peace** <sub>tt0063794</sub> | 1965 | 373 | Sergey Bondarchuk |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
 | 8.0 | **Barefoot Gen (A)** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
 | 7.9 | Kagemusha <sub>tt0080979</sub> | 1980 | 162 | Akira Kurosawa |
-| 7.9 | Lessons of Darkness <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
 | 7.8 | All Quiet on the Western Front <sub>tt1016150</sub> | 2022 | 148 | Edward Berger |
 | 7.8 | The Wind Rises (A) <sub>tt2013293</sub> | 2013 | 126 | Hayao Miyazaki |
 | 7.7 | Beasts of No Nation <sub>tt1365050</sub> | 2015 | 137 | Cary Joji Fukunaga |
@@ -1177,7 +1196,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 8.3 | **War and Peace** <sub>tt0063794</sub> | 1965 | 373 | Sergey Bondarchuk |
 | 8.2 | **The Elephant Man** <sub>tt0080678</sub> | 1980 | 124 | David Lynch |
 | 8.1 | **Ben-Hur** <sub>tt0052618</sub> | 1959 | 212 | William Wyler |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
 | 8.0 | **Barefoot Gen (A)** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
 | 8.0 | **Into the West (S)** <sub>tt0409572</sub> | 2005 | 92/ep | Spielberg-produced frontier saga |
 | 7.9 | Kagemusha <sub>tt0080979</sub> | 1980 | 162 | Akira Kurosawa |
@@ -1219,12 +1238,12 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 |---|---|---|---|---|
 | 8.3 | **Lawrence of Arabia** <sub>tt0056172</sub> | 1962 | 227 | David Lean |
 | 8.2 | **The Elephant Man** <sub>tt0080678</sub> | 1980 | 124 | David Lynch |
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
-| 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
-| 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Citizenfour (D)** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
+| 8.0 | **The Internet's Own Boy (Aaron Swartz) (D)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 8.0 | **Barefoot Gen (A)** <sub>tt0085218</sub> | 1983 | 83 | Hiroshima |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 7.9 | The Mirror <sub>tt0072443</sub> | 1975 | 107 | Andrei Tarkovsky |
 | 7.9 | Mishima: A Life in Four Chapters <sub>tt0089603</sub> | 1985 | 120 | The writer and the samurai ideal |
 | 7.8 | The Irishman <sub>tt1302006</sub> | 2019 | 209 | Martin Scorsese |
@@ -1237,7 +1256,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 7.5 | The Color of Pomegranates <sub>tt0063555</sub> | 1969 | 79 | Armenian film by Tbilisi-born Sergei Parajanov |
 | 7.4 | Love & Mercy <sub>tt0903657</sub> | 2014 | 121 | Bill Pohlad |
 | 7.4 | Immortal Beloved <sub>tt0110116</sub> | 1994 | 121 | Bernard Rose |
-| 7.4 | Becoming Led Zeppelin <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
+| 7.4 | Becoming Led Zeppelin (D) <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
 | 7.3 | First Man <sub>tt1213641</sub> | 2018 | 141 | Neil Armstrong biopic |
 | 7.3 | Lust for Life <sub>tt0049456</sub> | 1956 | 122 | Vincente Minnelli, George Cukor |
 | 7.2 | Steve Jobs <sub>tt2080374</sub> | 2015 | 122 | Danny Boyle |
@@ -1258,20 +1277,20 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
-| 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.2 | **Koyaanisqatsi (D)** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
 | 8.1 | **Autumn Sonata** <sub>tt0077711</sub> | 1978 | 99 | Ingmar Bergman |
 | 8.0 | **Pink Floyd: The Wall** <sub>tt0084503</sub> | 1982 | 95 | Alan Parker |
 | 7.9 | This Is Spinal Tap <sub>tt0088258</sub> | 1984 | 82 | Rock mockumentary (Rob Reiner) |
 | 7.8 | Interstella 5555 (A) <sub>tt0368667</sub> | 2003 | 68 | Daisuke Nishio, Hirotoshi Rissen, Kazuhisa Takenouchi |
-| 7.8 | Sigur Rós: Inni <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
+| 7.8 | Sigur Rós: Inni (D) <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
 | 7.7 | Sound of Metal <sub>tt5363618</sub> | 2019 | 120 | Darius Marder |
 | 7.6 | O Lucky Man! <sub>tt0070464</sub> | 1973 | 178 | Lindsay Anderson |
 | 7.5 | The Color of Pomegranates <sub>tt0063555</sub> | 1969 | 79 | Armenian film by Tbilisi-born Sergei Parajanov |
 | 7.4 | Love & Mercy <sub>tt0903657</sub> | 2014 | 121 | Bill Pohlad |
 | 7.4 | Immortal Beloved <sub>tt0110116</sub> | 1994 | 121 | Bernard Rose |
 | 7.4 | Entergalactic (A) <sub>tt10687116</sub> | 2022 | 93 | Fletcher Moules |
-| 7.4 | Becoming Led Zeppelin <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
+| 7.4 | Becoming Led Zeppelin (D) <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
 | 7.3 | The Rutles: All You Need Is Cash <sub>tt0077147</sub> | 1978 | 76 | Beatles mockumentary (Eric Idle) |
 | 7.2 | The Buddy Holly Story <sub>tt0077280</sub> | 1978 | 114 | Steve Rash |
 | 7.2 | American Pop (A) <sub>tt0082009</sub> | 1981 | 96 | Ralph Bakshi |
@@ -1279,7 +1298,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 7.0 | La Bamba <sub>tt0093378</sub> | 1987 | 108 | Luis Valdez |
 | 7.0 | Genius Party Beyond (A) <sub>tt1305678</sub> | 2008 | 85 | Mahiro Maeda, Masahiro Maeda, Kōji Morimoto, Kazuto Nakazawa, Tatsuyuki Tanaka, Shin'ya Ôhira |
 | 6.9 | Frank <sub>tt1605717</sub> | 2014 | 95 | Lenny Abrahamson |
-| 6.9 | Tonite Let's All Make Love in London <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
+| 6.9 | Tonite Let's All Make Love in London (D) <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
 | 6.7 | Mo' Better Blues <sub>tt0100168</sub> | 1990 | 130 | Spike Lee |
 | 6.7 | Honeydripper <sub>tt0829193</sub> | 2007 | 124 | John Sayles |
 | 6.6 | The Polar Express (A) <sub>tt0338348</sub> | 2004 | 100 | Robert Zemeckis |
@@ -1287,7 +1306,7 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | 6.3 | Great Balls of Fire! <sub>tt0097457</sub> | 1989 | 108 | Jim McBride |
 | 6.3 | CB4 <sub>tt0106500</sub> | 1993 | 89 | Hip-hop parody (Chris Rock) |
 | 6.2 | A Night at the Roxbury <sub>tt0120770</sub> | 1998 | 82 | John Fortenberry |
-| 6.2 | One + One <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
+| 6.2 | One + One (D) <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
 | 5.9 | Rock of Ages <sub>tt1336608</sub> | 2012 | 123 | Adam Shankman |
 
 <a id="hackers-tech-and-math"></a>
@@ -1297,8 +1316,8 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.5 | **Pantheon (S) (A)** <sub>tt11680642</sub> | 2022 | 41/ep | Animation, Action, Adventure |
-| 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
-| 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
+| 8.0 | **Citizenfour (D)** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
+| 8.0 | **The Internet's Own Boy (Aaron Swartz) (D)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
 | 7.9 | The Billion Dollar Code (S) <sub>tt15392100</sub> | 2021 | 60/ep | Biography, Crime, Drama |
 | 7.7 | Upload (S) <sub>tt7826376</sub> | 2020 | 30/ep | Comedy, Mystery, Sci-Fi |
 | 7.4 | The Playlist (S) <sub>tt11564258</sub> | 2022 | 50/ep | Biography, Drama, Music |
@@ -1439,8 +1458,8 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
 | 8.0 | **Song of the Sea (A)** <sub>tt1865505</sub> | 2014 | 93 | Tomm Moore |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 7.9 | The Tragedy of Man (A) <sub>tt0176694</sub> | 2011 | 166 | Marcell Jankovics |
 | 7.8 | Coraline (A) <sub>tt0327597</sub> | 2009 | 100 | Henry Selick |
 | 7.8 | Isle of Dogs (A) <sub>tt5104604</sub> | 2018 | 101 | Wes Anderson |
@@ -1510,18 +1529,19 @@ Together with **Part 5 (comedies)** and **Part 6 (westerns, Georgian films)**, e
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.2 | **Searching for Sugar Man** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
-| 8.2 | **Koyaanisqatsi** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
-| 8.0 | **Waltz with Bashir (A)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
-| 8.0 | **Citizenfour** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
-| 8.0 | **The Internet's Own Boy (Aaron Swartz)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
-| 7.8 | Sigur Rós: Inni <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
-| 7.5 | Kumaré <sub>tt1865425</sub> | 2011 | 84 | Fake guru experiment, funny and moving |
-| 7.4 | Becoming Led Zeppelin <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
-| 6.9 | Tonite Let's All Make Love in London <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
-| 6.2 | One + One <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
-| 4.6 | Alien Gods <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
+| 8.2 | **Searching for Sugar Man (D)** <sub>tt2125608</sub> | 2012 | 86 | Malik Bendjelloul |
+| 8.2 | **Koyaanisqatsi (D)** <sub>tt0085809</sub> | 1982 | 86 | Godfrey Reggio |
+| 8.0 | **Waltz with Bashir (A) (D)** <sub>tt1185616</sub> | 2008 | 90 | Ari Folman |
+| 8.0 | **Citizenfour (D)** <sub>tt4044364</sub> | 2014 | 114 | Laura Poitras |
+| 8.0 | **The Internet's Own Boy (Aaron Swartz) (D)** <sub>tt3268458</sub> | 2014 | 105 | Brian Knappenberger |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.8 | Sigur Rós: Inni (D) <sub>tt2011232</sub> | 2011 | 74 | Vincent Morisset · few votes |
+| 7.5 | Kumaré (D) <sub>tt1865425</sub> | 2011 | 84 | Fake guru experiment, funny and moving |
+| 7.4 | Becoming Led Zeppelin (D) <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
+| 6.9 | Tonite Let's All Make Love in London (D) <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
+| 6.2 | One + One (D) <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
+| 4.6 | Alien Gods (D) <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
 
 ---
 
@@ -1571,7 +1591,7 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 | 8.0 | **Network** <sub>tt0074958</sub> | 1976 | 121 | TV news satire |
 | 7.9 | This Is Spinal Tap <sub>tt0088258</sub> | 1984 | 82 | Rock mockumentary (Rob Reiner) |
 | 7.8 | The King of Comedy <sub>tt0085794</sub> | 1982 | 109 | Celebrity obsession |
-| 7.5 | Kumaré <sub>tt1865425</sub> | 2011 | 84 | Fake guru experiment, funny and moving |
+| 7.5 | Kumaré (D) <sub>tt1865425</sub> | 2011 | 84 | Fake guru experiment, funny and moving |
 | 7.4 | Black Dynamite <sub>tt1190536</sub> | 2009 | 84 | Blaxploitation parody |
 | 7.3 | The Rutles: All You Need Is Cash <sub>tt0077147</sub> | 1978 | 76 | Beatles mockumentary (Eric Idle) |
 | 7.2 | Triangle of Sadness <sub>tt7322224</sub> | 2022 | 147 | The super-rich |
@@ -1666,7 +1686,7 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 7.3 | Kizumonogatari Part 1: Tekketsu (A) <sub>tt3138698</sub> | 2016 | 64 | Tatsuya Oishi, Akiyuki Shinbō |
 
 <a id="comedy-picks-by-mood"></a>
@@ -1674,7 +1694,7 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 ## 🎯 Comedy picks by mood
 
 - **You want to laugh out loud:** Airplane! (7.7, 88), Monty Python and the Holy Grail (8.1, 91) or This Is Spinal Tap (7.9, 82).
-- **You want something clever:** Kumaré (7.5, 84), Wag the Dog (7.1, 97) or The King of Comedy (7.8, 109).
+- **You want something clever:** Kumaré (D) (7.5, 84), Wag the Dog (7.1, 97) or The King of Comedy (7.8, 109).
 - **You want a parody:** Black Dynamite (7.4, 84), The Rutles: All You Need Is Cash (7.3, 76) or CB4 (6.3, 89).
 - **You want something warm:** Roman Holiday (8.0, 118), Robot Dreams (A) (7.6, 103) or The Secret Life of Walter Mitty (7.3, 114).
 - **You have only an hour:** Staged (S) (8.5, 22/ep) or The Studio (S) (8.0, 30/ep). Two episodes fit.
@@ -1695,7 +1715,7 @@ Vikram Gandhi, a New Jersey filmmaker, grows a beard, puts on a fake accent and 
 |---|---|---|---|---|
 | 8.7 | **8 Minutes** <sub>tt7016518</sub> | 2017 | 13 | Giorgi Gogichaishvili · few votes |
 | 8.6 | **Tetri bairagebi (White Flags)** <sub>tt0848477</sub> | 1990 | 168 | Giga Lortkipanidze · few votes |
-| 8.0 | **Rezo (A)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
+| 8.0 | **Rezo (A) (D)** <sub>tt7526492</sub> | 2018 | 62 | Animated documentary about Rezo Gabriadze · few votes |
 | 8.0 | **Alaverdoba** <sub>tt0174452</sub> | 1962 | 50 | Giorgi Shengelaia · few votes |
 | 8.0 | **Mediator** <sub>tt1191128</sub> | 2008 | 92 | Dito Tsintsadze · few votes |
 | 7.9 | Didi mtsvane veli (The Great Green Valley) <sub>tt0274462</sub> | 1967 | 85 | Merab Kokochashvili · few votes |
@@ -1757,7 +1777,7 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | 7.7 | Kubo and the Two Strings (A) <sub>tt4302938</sub> | 2016 | 101 | Samurai fantasy (Laika) |
 | 7.7 | Shigurui: Death Frenzy (S) (A) <sub>tt1233119</sub> | 2007 | 24/ep | Brutal and realistic |
 | 7.6 | Lone Wolf and Cub: Sword of Vengeance <sub>tt0068815</sub> | 1972 | 84 | Classic chanbara, spaghetti-western feel |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
 | 7.2 | Samurai Fiction <sub>tt0170544</sub> | 1998 | 111 | Stylish samurai comedy |
 | 7.0 | Ninja Kamui (S) (A) <sub>tt28480255</sub> | 2024 | 23/ep | Modern-day ninja |
 
@@ -1856,7 +1876,7 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | 8.2 | **Metropolis** <sub>tt0017136</sub> | 1927 | 150 | Fritz Lang |
 | 8.1 | **Faust** <sub>tt0016847</sub> | 1926 | 107 | F.W. Murnau |
 | 7.9 | Wings of Desire <sub>tt0093191</sub> | 1987 | 128 | Wim Wenders |
-| 7.9 | Lessons of Darkness <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
+| 7.9 | Lessons of Darkness (D) <sub>tt0104706</sub> | 1992 | 54 | Werner Herzog |
 | 7.8 | All Quiet on the Western Front <sub>tt1016150</sub> | 2022 | 148 | Edward Berger |
 | 6.6 | Ring of the Nibelungs <sub>tt0387541</sub> | 2004 | 184 | Uli Edel |
 
@@ -1965,7 +1985,7 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | 7.1 | On the Silver Globe <sub>tt0093593</sub> | 1988 | 166 | Andrzej Żuławski |
 | 7.1 | Dante's Inferno <sub>tt0002130</sub> | 1911 | 71 | Francesco Bertolini, Adolfo Padovan, Giuseppe de Liguoro |
 | 6.9 | Tetsuo: The Iron Man <sub>tt0096251</sub> | 1989 | 67 | Shin'ya Tsukamoto |
-| 6.9 | Tonite Let's All Make Love in London <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
+| 6.9 | Tonite Let's All Make Love in London (D) <sub>tt0062379</sub> | 1967 | 70 | Peter Whitehead · few votes |
 | 6.7 | MFKZ (A) <sub>tt4717402</sub> | 2017 | 94 | Shōjirō Nishimi, Guillaume Renard |
 | 6.6 | THX 1138 <sub>tt0066434</sub> | 1971 | 86 | George Lucas |
 | 6.6 | Heavy Metal (A) <sub>tt0082509</sub> | 1981 | 86 | Gerald Potterton, John Bruno, John Halas, Julian Harris, Jimmy T. Murakami, Barrie Nelson, Paul Sabella, Jack Stokes, Pino Van Lamsweerde, Harold Whitaker |
@@ -1979,7 +1999,7 @@ Japanese anime films are in **🇯🇵 Anime films** (Part 4), and anime series 
 | 6.4 | More <sub>tt0064694</sub> | 1969 | 112 | Barbet Schroeder |
 | 6.3 | Wizards (A) <sub>tt0076929</sub> | 1977 | 80 | Ralph Bakshi |
 | 6.3 | Demon City Shinjuku (A) <sub>tt0094995</sub> | 1988 | 82 | Yoshiaki Kawajiri |
-| 6.2 | One + One <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
+| 6.2 | One + One (D) <sub>tt0063665</sub> | 1968 | 115 | Jean-Luc Godard |
 | 6.1 | Vampire's Kiss <sub>tt0098577</sub> | 1988 | 103 | Robert Bierman |
 | 6.0 | Hardware <sub>tt0099740</sub> | 1990 | 94 | Richard Stanley |
 | 6.0 | Steppenwolf <sub>tt0072206</sub> | 1974 | 107 | Fred Haines |
@@ -2059,7 +2079,7 @@ Light, popular and nothing heavy.
 | 7.5 | Sinners <sub>tt31193180</sub> | 2025 | 137 | Ryan Coogler |
 | 7.5 | 3 Body Problem (S) <sub>tt13016388</sub> | 2024 | 60/ep | Adventure, Drama, Fantasy |
 | 7.4 | Conclave <sub>tt20215234</sub> | 2024 | 120 | Edward Berger |
-| 7.4 | Becoming Led Zeppelin <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
+| 7.4 | Becoming Led Zeppelin (D) <sub>tt10365912</sub> | 2025 | 122 | Bernard MacMahon |
 | 7.1 | Nosferatu <sub>tt5040012</sub> | 2024 | 132 | Robert Eggers |
 | 7.1 | Alien: Earth (S) <sub>tt13623632</sub> | 2025 | 55/ep | Drama, Horror, Sci-Fi |
 | 7.0 | Heretic <sub>tt28015403</sub> | 2024 | 111 | Scott Beck, Bryan Woods |
@@ -2085,7 +2105,7 @@ Mini-series have a planned ending, so you won't get stuck in a show that runs fo
 
 | Rating | Title | Year | Min | Notes |
 |---|---|---|---|---|
-| 9.3 | **Cosmos (S)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
+| 9.3 | **Cosmos (S) (D)** <sub>tt0081846</sub> | 1980 | 60/ep | Carl Sagan, 1980 |
 | 8.6 | **Rurouni Kenshin: Trust & Betrayal (S) (A)** <sub>tt0203082</sub> | 1999 | 30/ep | 4 OVAs, finishable |
 | 8.1 | **Pluto (S) (A)** <sub>tt26737616</sub> | 2023 | 62/ep | Animation, Action, Drama |
 | 8.0 | **Golden Boy (S) (A)** <sub>tt0159145</sub> | 1995 | 28/ep | Comedy, 6 eps |
@@ -2098,7 +2118,7 @@ Mini-series have a planned ending, so you won't get stuck in a show that runs fo
 | 7.5 | Cyber City Oedo 808 (S) (A) <sub>tt0220218</sub> | 1990 | 40/ep | 90s cyberpunk OVA, 3 eps |
 | 7.4 | Halston (S) <sub>tt9569546</sub> | 2021 | 45/ep | Biography, Drama |
 | 7.4 | The Playlist (S) <sub>tt11564258</sub> | 2022 | 50/ep | Biography, Drama, Music |
-| 7.4 | Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
+| 7.4 | Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | 2021 | 44/ep | Docudrama, the history behind it all |
 | 7.3 | Moon Knight (S) <sub>tt10234724</sub> | 2022 | 50/ep | Action, Adventure, Fantasy |
 | 7.3 | Too Old to Die Young (S) <sub>tt6517320</sub> | 2019 | 76/ep | Crime, Drama, Thriller |
 | 7.0 | Zero Day (S) <sub>tt23872886</sub> | 2025 | 50/ep | Drama, Thriller |
@@ -2152,7 +2172,7 @@ Mini-series have a planned ending, so you won't get stuck in a show that runs fo
 | 4.9 | Last Sentinel <sub>tt5153956</sub> | 2023 | 117 | Tanel Toom |
 | 4.9 | Space Station 76 <sub>tt2369317</sub> | 2014 | 93 | Jack Plotnick |
 | 4.8 | A Serbian Film <sub>tt1273235</sub> | 2010 | 104 | Srdjan Spasojevic |
-| 4.6 | Alien Gods <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
+| 4.6 | Alien Gods (D) <sub>tt11672632</sub> | 2019 | 70 | Ancient-aliens documentary · few votes |
 | 4.3 | A Sound of Thunder <sub>tt0318081</sub> | 2005 | 110 | Peter Hyams |
 
 ---
@@ -2176,10 +2196,10 @@ All 434 titles with the sections they appear in.
 | A Serbian Film <sub>tt1273235</sub> | Movie | 2010 | 104 | 4.8 | Mystery, Horror, European, Cult, Low-rated |
 | A Series of Unfortunate Events <sub>tt0339291</sub> | Movie | 2004 | 108 | 6.8 | Fantasy, Comedy: feel-good, Easy watch |
 | A Sound of Thunder <sub>tt0318081</sub> | Movie | 2005 | 110 | 4.3 | Sci-fi, Action, Horror, Low-rated |
-| Age of Samurai: Battle for Japan (S) <sub>tt10551256</sub> | TV Mini Series | 2021 | 44/ep | 7.4 | One episode, Adventure (short), Historical (short), Documentary (short), Samurai, Mini-series |
+| Age of Samurai: Battle for Japan (S) (D) <sub>tt10551256</sub> | TV Mini Series | 2021 | 44/ep | 7.4 | One episode, Adventure (short), Historical (short), Documentary (short), Samurai, Mini-series |
 | Airplane! <sub>tt0080339</sub> | Movie | 1980 | 88 | 7.7 | Under 100 min, Comedy: classic, Easy watch |
 | Alaverdoba <sub>tt0174452</sub> | Movie | 1962 | 50 | 8.0 | Under-1h features, Historical (short), Arthouse (short), Top rated, Georgian |
-| Alien Gods <sub>tt11672632</sub> | Video | 2019 | 70 | 4.6 | 66–80 min, Space, Documentary, Low-rated |
+| Alien Gods (D) <sub>tt11672632</sub> | Video | 2019 | 70 | 4.6 | 66–80 min, Space, Documentary, Low-rated |
 | Alien: Earth (S) <sub>tt13623632</sub> | TV Series | 2025 | 55/ep | 7.1 | One episode, Space (short), Horror (short), Space, New |
 | Alita: Battle Angel <sub>tt0437086</sub> | Movie | 2019 | 122 | 7.3 | Sci-fi, Action, Crime |
 | All Quiet on the Western Front <sub>tt1016150</sub> | Movie | 2022 | 148 | 7.8 | War, European |
@@ -2189,7 +2209,7 @@ All 434 titles with the sections they appear in.
 | Alternative Math <sub>tt7044478</sub> | Short | 2017 | 9 | 7.3 | Short films, Quick bites, Comedy (short), Tech |
 | American Pop (A) <sub>tt0082009</sub> | Movie | 1981 | 96 | 7.2 | Masters, Historical, Music, Animated film |
 | An Inspector Calls <sub>tt4271918</sub> | TV Movie | 2015 | 87 | 7.6 | Crime, Mystery |
-| Ancient Apocalypse (S) <sub>tt22807484</sub> | TV Series | 2022 | 30/ep | 7.3 | Short episodes, Historical (short), Documentary (short) |
+| Ancient Apocalypse (S) (D) <sub>tt22807484</sub> | TV Series | 2022 | 30/ep | 7.3 | Short episodes, Historical (short), Documentary (short) |
 | Andor (S) <sub>tt9253284</sub> | TV Series | 2022 | 60/ep | 8.6 | One episode, Adventure (short), Space (short), Space |
 | Angel's Egg (A) <sub>tt0208502</sub> | Video | 1985 | 71 | 7.4 | 66–80 min, Masters, Sci-fi, Anime film |
 | Antitrust <sub>tt0218817</sub> | Movie | 2001 | 108 | 6.1 | Action, Crime, Tech |
@@ -2202,7 +2222,7 @@ All 434 titles with the sections they appear in.
 | Battle Royale <sub>tt0266308</sub> | Movie | 2000 | 114 | 7.5 | Action, Crime, Japanese |
 | Battlestar Galactica (S) <sub>tt0407362</sub> | TV Series | 2004 | 45/ep | 8.7 | One episode, Adventure (short), Space (short), Space |
 | Beasts of No Nation <sub>tt1365050</sub> | Movie | 2015 | 137 | 7.7 | War |
-| Becoming Led Zeppelin <sub>tt10365912</sub> | Movie | 2025 | 122 | 7.4 | Biopic, Music, Documentary, New |
+| Becoming Led Zeppelin (D) <sub>tt10365912</sub> | Movie | 2025 | 122 | 7.4 | Biopic, Music, Documentary, New |
 | Begotten <sub>tt0101420</sub> | Movie | 1989 | 72 | 5.5 | 66–80 min, Horror, Fantasy, Cult, Low-rated |
 | Belladonna of Sadness (A) <sub>tt0071203</sub> | Movie | 1973 | 86 | 7.3 | Anime film, Cult |
 | Ben-Hur <sub>tt0052618</sub> | Movie | 1959 | 212 | 8.1 | Top rated, Masters, Epics, Historical, Drama, Early classic |
@@ -2232,11 +2252,11 @@ All 434 titles with the sections they appear in.
 | Castlevania: Nocturne (S) (A) <sub>tt14833612</sub> | TV Series | 2023 | 30/ep | 7.5 | Short episodes, Adventure (short), Animation (short), Horror (short) |
 | CB4 <sub>tt0106500</sub> | Movie | 1993 | 89 | 6.3 | Music, Comedy: satire |
 | Cinema Paradiso <sub>tt0095765</sub> | Movie | 1988 | 174 | 8.5 | Top rated, Drama, European |
-| Citizenfour <sub>tt4044364</sub> | Movie | 2014 | 114 | 8.0 | Top rated, Biopic, Tech, Documentary |
+| Citizenfour (D) <sub>tt4044364</sub> | Movie | 2014 | 114 | 8.0 | Top rated, Biopic, Tech, Documentary |
 | Conclave <sub>tt20215234</sub> | Movie | 2024 | 120 | 7.4 | Crime, New |
 | Contempt <sub>tt0057345</sub> | Movie | 1963 | 102 | 7.4 | Masters, Drama, European |
 | Coraline (A) <sub>tt0327597</sub> | Movie | 2009 | 100 | 7.8 | Under 100 min, Animated film, Easy watch |
-| Cosmos (S) <sub>tt0081846</sub> | TV Mini Series | 1980 | 60/ep | 9.3 | One episode, Space (short), Documentary (short), Space, Mini-series |
+| Cosmos (S) (D) <sub>tt0081846</sub> | TV Mini Series | 1980 | 60/ep | 9.3 | One episode, Space (short), Documentary (short), Space, Mini-series |
 | Cowboy Bebop: The Movie (A) <sub>tt0275277</sub> | Movie | 2001 | 115 | 7.8 | Sci-fi, Space, Anime film |
 | Creature Commandos (S) (A) <sub>tt26545355</sub> | TV Series | 2024 | 23/ep | 7.8 | Short episodes, Comedy (short), Adventure (short), Animation (short), Futuristic (short), Crime (short), Horror (short), New |
 | Cries & Whispers <sub>tt0069467</sub> | Movie | 1972 | 92 | 7.9 | Masters, Under 100 min, Drama, European |
@@ -2321,14 +2341,14 @@ All 434 titles with the sections they appear in.
 | Jin-Roh: The Wolf Brigade (A) <sub>tt0193253</sub> | Movie | 1999 | 102 | 7.3 | Sci-fi, Anime film |
 | Kagemusha <sub>tt0080979</sub> | Movie | 1980 | 162 | 7.9 | Masters, War, Historical, Japanese, Samurai |
 | Kaiju No. 8 (S) (A) <sub>tt21975436</sub> | TV Series | 2024 | 24/ep | 8.2 | Short episodes, Adventure (short), Anime, Futuristic (short), New |
-| Kalifornia <sub>tt0107302</sub> | Movie | 1993 | 117 | 6.7 | Crime |
+| Kalifornia <sub>tt0107302</sub> | Movie | 1993 | 117 | 6.7 | My collection, Crime |
 | Killers of the Flower Moon <sub>tt5537002</sub> | Movie | 2023 | 206 | 7.5 | Masters, Epics, Crime, Historical, Western |
 | Kingdom of Heaven <sub>tt0320661</sub> | Movie | 2005 | 144 | 7.3 | Masters, Action, War, Historical |
 | Kizumonogatari Part 1: Tekketsu (A) <sub>tt3138698</sub> | Movie | 2016 | 64 | 7.3 | Under-1h features, Comedy (short), Anime, Horror (short), Horror, Drama, Anime film, Comedy: more |
-| Koyaanisqatsi <sub>tt0085809</sub> | Movie | 1982 | 86 | 8.2 | Top rated, Under 100 min, Music, Documentary |
+| Koyaanisqatsi (D) <sub>tt0085809</sub> | Movie | 1982 | 86 | 8.2 | Top rated, Under 100 min, Music, Documentary |
 | Kramer vs. Kramer <sub>tt0079417</sub> | Movie | 1979 | 105 | 7.8 | Drama |
 | Kubo and the Two Strings (A) <sub>tt4302938</sub> | Movie | 2016 | 101 | 7.7 | Animated film, About Japan, Samurai, Easy watch |
-| Kumaré <sub>tt1865425</sub> | Movie | 2011 | 84 | 7.5 | Documentary, Featured, Comedy: satire |
+| Kumaré (D) <sub>tt1865425</sub> | Movie | 2011 | 84 | 7.5 | Documentary, Featured, Comedy: satire |
 | Kwaidan <sub>tt0058279</sub> | Movie | 1964 | 183 | 7.9 | Masters, Epics, Horror, Historical, Fantasy, Japanese, Samurai |
 | La Bamba <sub>tt0093378</sub> | Movie | 1987 | 108 | 7.0 | Biopic, Music |
 | La Dolce Vita <sub>tt0053779</sub> | Movie | 1960 | 174 | 8.0 | Top rated, Masters, Comedy: classic, European |
@@ -2338,7 +2358,7 @@ All 434 titles with the sections they appear in.
 | Lastman (S) (A) <sub>tt6296094</sub> | TV Series | 2016 | 11/ep | 8.4 | Very short series, Quick bites, Comedy (short), Adventure (short), Animation (short), Crime (short), Horror (short) |
 | Lawrence of Arabia <sub>tt0056172</sub> | Movie | 1962 | 227 | 8.3 | Top rated, Epics, War, Historical, Biopic |
 | Legend of the Galactic Heroes (S) (A) <sub>tt0096633</sub> | TV Series | 1988 | 25/ep | 9.0 | Short episodes, Anime, Space (short), Space |
-| Lessons of Darkness <sub>tt0104706</sub> | Movie | 1992 | 54 | 7.9 | Under-1h features, Historical (short), Arthouse (short), War, European |
+| Lessons of Darkness (D) <sub>tt0104706</sub> | Movie | 1992 | 54 | 7.9 | Under-1h features, Historical (short), Documentary (short), Arthouse (short), War, Documentary, European |
 | Little Buddha <sub>tt0107426</sub> | Movie | 1993 | 123 | 6.2 | Drama |
 | Loki (S) <sub>tt9140554</sub> | TV Series | 2021 | 50/ep | 8.2 | One episode, Adventure (short), Futuristic (short), Easy watch |
 | Lone Wolf and Cub: Sword of Vengeance <sub>tt0068815</sub> | Movie | 1972 | 84 | 7.6 | Action, Historical, Japanese, Samurai, Western |
@@ -2388,7 +2408,7 @@ All 434 titles with the sections they appear in.
 | O Lucky Man! <sub>tt0070464</sub> | Movie | 1973 | 178 | 7.6 | Music, Fantasy, Comedy: classic |
 | On the Silver Globe <sub>tt0093593</sub> | Movie | 1988 | 166 | 7.1 | Sci-fi, Space, Fantasy, European, Cult |
 | Once Upon a Time in Mexico <sub>tt0285823</sub> | Movie | 2003 | 102 | 6.3 | Action, Crime, Western |
-| One + One <sub>tt0063665</sub> | Movie | 1968 | 115 | 6.2 | Masters, Music, Documentary, Cult |
+| One + One (D) <sub>tt0063665</sub> | Movie | 1968 | 115 | 6.2 | Masters, Music, Documentary, Cult |
 | One Hour Photo <sub>tt0265459</sub> | Movie | 2002 | 96 | 6.8 | Crime |
 | One Hundred Years of Solitude (S) <sub>tt9892936</sub> | TV Series | 2024 | 60/ep | 8.3 | One episode, Historical (short), New |
 | One Piece (S) <sub>tt11737520</sub> | TV Series | 2023 | 60/ep | 8.3 | One episode, Comedy (short), Adventure (short) |
@@ -2419,9 +2439,9 @@ All 434 titles with the sections they appear in.
 | Record of the Lodoss War (S) (A) <sub>tt0100044</sub> | TV Series | 1990 | 25/ep | 7.4 | Short episodes, Adventure (short), Anime |
 | Redline (A) <sub>tt1483797</sub> | Movie | 2009 | 102 | 7.5 | Sci-fi, Anime film, Cult |
 | Regression <sub>tt3319920</sub> | Movie | 2015 | 106 | 5.6 | Crime, Mystery, Low-rated |
-| Rezo (A) <sub>tt7526492</sub> | Movie | 2018 | 62 | 8.0 | Under-1h features, Comedy (short), Animation (short), Documentary (short), Arthouse (short), Top rated, Biopic, Animated film, Documentary, Comedy: more, Georgian |
+| Rezo (A) (D) <sub>tt7526492</sub> | Movie | 2018 | 62 | 8.0 | Under-1h features, Comedy (short), Animation (short), Documentary (short), Arthouse (short), Top rated, Biopic, Animated film, Documentary, Comedy: more, Georgian |
 | Ring of the Nibelungs <sub>tt0387541</sub> | TV Movie | 2004 | 184 | 6.6 | Epics, Action, Fantasy, European |
-| Rise of Empires: Ottoman (S) <sub>tt9244578</sub> | TV Series | 2020 | 45/ep | 8.0 | One episode, Historical (short), Documentary (short) |
+| Rise of Empires: Ottoman (S) (D) <sub>tt9244578</sub> | TV Series | 2020 | 45/ep | 8.0 | One episode, Historical (short), Documentary (short) |
 | Robot Chicken (S) (A) <sub>tt0437745</sub> | TV Series | 2005 | 11/ep | 7.7 | Very short series, Quick bites, Comedy (short), Adventure (short), Animation (short), Futuristic (short) |
 | Robot Dreams (A) <sub>tt13429870</sub> | Movie | 2023 | 103 | 7.6 | Animated film, Comedy: animated, European, Easy watch |
 | Rock of Ages <sub>tt1336608</sub> | Movie | 2012 | 123 | 5.9 | Music, Drama, Comedy: feel-good, Low-rated |
@@ -2435,7 +2455,7 @@ All 434 titles with the sections they appear in.
 | Russian Ark <sub>tt0318034</sub> | Movie | 2002 | 99 | 7.2 | Mystery, Historical, Fantasy, European |
 | Sammas (A) <sub>tt1075394</sub> | Short | 1989 | 10 | 6.8 | Short films, Quick bites, Comedy (short), Animation (short), European |
 | Samurai Fiction <sub>tt0170544</sub> | Movie | 1998 | 111 | 7.2 | Action, Historical, Comedy: absurd, Japanese, Samurai |
-| Searching for Sugar Man <sub>tt2125608</sub> | Movie | 2012 | 86 | 8.2 | Top rated, Under 100 min, Mystery, Biopic, Music, Documentary |
+| Searching for Sugar Man (D) <sub>tt2125608</sub> | Movie | 2012 | 86 | 8.2 | Top rated, Under 100 min, Mystery, Biopic, Music, Documentary |
 | Sense8 (S) <sub>tt2431438</sub> | TV Series | 2015 | 60/ep | 8.2 | One episode, Futuristic (short) |
 | Severance (S) <sub>tt11280740</sub> | TV Series | 2022 | 50/ep | 8.6 | One episode, Futuristic (short) |
 | Sex & Drugs & Rock & Roll (S) <sub>tt3594982</sub> | TV Series | 2015 | 21/ep | 7.1 | Short episodes, Comedy (short) |
@@ -2445,7 +2465,7 @@ All 434 titles with the sections they appear in.
 | Shigurui: Death Frenzy (S) (A) <sub>tt1233119</sub> | TV Mini Series | 2007 | 24/ep | 7.7 | Short episodes, Anime, Historical (short), Samurai, Mini-series |
 | Short Cuts <sub>tt0108122</sub> | Movie | 1993 | 188 | 7.6 | Epics, Comedy: classic |
 | Shutter <sub>tt0482599</sub> | Movie | 2008 | 85 | 5.2 | Mystery, Horror, About Japan, Low-rated |
-| Sigur Rós: Inni <sub>tt2011232</sub> | Movie | 2011 | 74 | 7.8 | 66–80 min, Under 100 min, Music, Documentary |
+| Sigur Rós: Inni (D) <sub>tt2011232</sub> | Movie | 2011 | 74 | 7.8 | 66–80 min, Under 100 min, Music, Documentary |
 | Silo (S) <sub>tt14688458</sub> | TV Series | 2023 | 49/ep | 8.1 | One episode, Adventure (short), Futuristic (short) |
 | Sinners <sub>tt31193180</sub> | Movie | 2025 | 137 | 7.5 | Horror, New |
 | Slaughterhouse-Five <sub>tt0069280</sub> | Movie | 1972 | 104 | 6.8 | Sci-fi, War, Comedy: absurd |
@@ -2469,7 +2489,7 @@ All 434 titles with the sections they appear in.
 | Stripes <sub>tt0083131</sub> | Movie | 1981 | 106 | 6.8 | War, Comedy: classic, Easy watch |
 | Succession (S) <sub>tt7660850</sub> | TV Series | 2018 | 60/ep | 8.8 | One episode, Comedy (short) |
 | Superjail! (S) (A) <sub>tt1031283</sub> | TV Series | 2007 | 10/ep | 7.7 | Very short series, Quick bites, Comedy (short), Animation (short), Crime (short), Horror (short), Cult |
-| Swordfish <sub>tt0244244</sub> | Movie | 2001 | 99 | 6.5 | Action, Crime, Tech |
+| Swordfish <sub>tt0244244</sub> | Movie | 2001 | 99 | 6.5 | My collection, Action, Crime, Tech |
 | Talk to Her <sub>tt0287467</sub> | Movie | 2002 | 112 | 7.9 | Mystery, Drama, European |
 | Tenet <sub>tt6723592</sub> | Movie | 2020 | 150 | 7.3 | Sci-fi, Action, Crime |
 | Tetri bairagebi (White Flags) <sub>tt0848477</sub> | Movie | 1990 | 168 | 8.6 | Top rated, Drama, Georgian |
@@ -2513,7 +2533,7 @@ All 434 titles with the sections they appear in.
 | The Holy Mountain <sub>tt0071615</sub> | Movie | 1973 | 114 | 7.7 | Masters, Fantasy, Cult |
 | The Hot Spot <sub>tt0099797</sub> | Movie | 1990 | 130 | 6.4 | Crime, Drama |
 | The Human Condition I <sub>tt0053114</sub> | Movie | 1959 | 208 | 8.5 | Top rated, Masters, Epics, War, Historical, Japanese, Early classic |
-| The Internet's Own Boy (Aaron Swartz) <sub>tt3268458</sub> | Movie | 2014 | 105 | 8.0 | Top rated, Crime, Biopic, Tech, Documentary |
+| The Internet's Own Boy (Aaron Swartz) (D) <sub>tt3268458</sub> | Movie | 2014 | 105 | 8.0 | Top rated, Crime, Biopic, Tech, Documentary |
 | The Irishman <sub>tt1302006</sub> | Movie | 2019 | 209 | 7.8 | Masters, Epics, Crime, Historical, Biopic |
 | The King of Comedy <sub>tt0085794</sub> | Movie | 1982 | 109 | 7.8 | Masters, Crime, Comedy: satire |
 | The Lawnmower Man <sub>tt0104692</sub> | Movie | 1992 | 108 | 5.5 | Sci-fi, Horror, Tech, Cult, Low-rated |
@@ -2566,7 +2586,7 @@ All 434 titles with the sections they appear in.
 | To Die For <sub>tt0114681</sub> | Movie | 1995 | 106 | 6.8 | Crime, Comedy: dark |
 | To Kill a Mockingbird <sub>tt0056592</sub> | Movie | 1962 | 129 | 8.2 | Top rated, Crime |
 | Tomorrowland <sub>tt1964418</sub> | Movie | 2015 | 130 | 6.4 | Sci-fi, Action, Mystery, Fantasy |
-| Tonite Let's All Make Love in London <sub>tt0062379</sub> | Movie | 1967 | 70 | 6.9 | 66–80 min, Music, Documentary, Cult |
+| Tonite Let's All Make Love in London (D) <sub>tt0062379</sub> | Movie | 1967 | 70 | 6.9 | 66–80 min, Music, Documentary, Cult |
 | Too Old to Die Young (S) <sub>tt6517320</sub> | TV Mini Series | 2019 | 76/ep | 7.3 | Mini-series, Long episodes |
 | Triangle of Sadness <sub>tt7322224</sub> | Movie | 2022 | 147 | 7.2 | Comedy: satire, European |
 | Trigun (S) (A) <sub>tt0251439</sub> | TV Series | 1998 | 24/ep | 8.2 | Short episodes, Comedy (short), Adventure (short), Anime, Space (short), Space, Western |
@@ -2587,7 +2607,7 @@ All 434 titles with the sections they appear in.
 | Videodrome <sub>tt0086541</sub> | Movie | 1983 | 87 | 7.1 | Masters, Sci-fi, Horror, Tech, Cult |
 | Wag the Dog <sub>tt0120885</sub> | Movie | 1997 | 97 | 7.1 | Comedy: satire |
 | Waking Life (A) <sub>tt0243017</sub> | Movie | 2001 | 99 | 7.6 | Animated film |
-| Waltz with Bashir (A) <sub>tt1185616</sub> | Movie | 2008 | 90 | 8.0 | Top rated, Under 100 min, War, Historical, Biopic, Animated film, Documentary |
+| Waltz with Bashir (A) (D) <sub>tt1185616</sub> | Movie | 2008 | 90 | 8.0 | Top rated, Under 100 min, War, Historical, Biopic, Animated film, Documentary |
 | War and Peace <sub>tt0063794</sub> | Movie | 1965 | 373 | 8.3 | Top rated, Epics, War, Historical, Drama, European |
 | War Horse <sub>tt1568911</sub> | Movie | 2011 | 146 | 7.2 | War, Historical |
 | WarGames <sub>tt0086567</sub> | Movie | 1983 | 114 | 7.1 | Sci-fi, Action, Crime, Tech |
