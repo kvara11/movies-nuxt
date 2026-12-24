@@ -315,6 +315,13 @@ CULT = pick([
     "One + One", "More",
 ])
 
+# 18+: IMDb's genre column has no adult/erotic tag, so these are picked by hand.
+ADULT_EROTIC = pick([
+    "In the Realm of the Senses", "Jamon Jamon", "Henry & June", "Damage", "Stealing Beauty",
+    "The Unbearable Lightness of Being", "Belladonna of Sadness", "The Pillow Book",
+    "Carnal Knowledge", "The Hot Spot", "Spicy City", "Golden Boy",
+])
+
 EASY = pick([
     "Parks and Recreation", "What We Do in the Shadows", "Staged", "The Studio", "Upload",
     "Airplane!", "Monty Python and the Holy Grail", "The Breakfast Club", "Stand by Me",
@@ -629,6 +636,9 @@ for country, keys in EUROPE.items():
 section("🎞 Silent and early classics (before 1960)", "Early classic",
         [r for r in rows if r["year"] and r["year"] < 1960 and not r["series"]])
 section("🤯 Cult and weird", "Cult", CULT)
+section("🔞 Adults only (18+): erotic and sensual", "18+ erotic", ADULT_EROTIC,
+        intro="Films and series with explicit or central erotic content. IMDb has no adult tag, "
+              "so this list is picked by hand. Viewer discretion.")
 
 # ---- Part 7
 h("---\n\n# 🧰 Part 7: Practical lists\n")
@@ -664,8 +674,8 @@ pick_line("Comedy, under an hour", ["Staged", "The Studio", "What We Do in the S
 pick_line("Dark and intense, under an hour", ["Monster", "Berserk", "Castlevania"])
 pick_line("Something you can finish completely", ["Rurouni Kenshin: Trust & Betrayal", "Paranoia Agent"])
 pick_line("Short films in one hour", ["La Jetée", "8 Minutes", "Room 8"], joiner=" and ")
-pick_line("Newly added, for a free evening", ["Nausicaä of the Valley of the Wind", "Cowboy Bebop: The Movie",
-          "This Is Spinal Tap", "Falling Leaves"])
+pick_line("Newly added, for a free evening", ["Good Will Hunting", "Dog Day Afternoon",
+          "Tokyo Godfathers", "Walk the Line"])
 pick_line("A great film under 100 minutes", ["Grave of the Fireflies", "Paths of Glory", "Persona", "Falling Leaves"])
 pick_line("A masterpiece when you have 3 hours", ["Solaris", "Stalker", "La Dolce Vita", "The Human Condition I: No Greater Love"])
 
