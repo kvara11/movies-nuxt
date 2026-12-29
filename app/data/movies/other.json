@@ -1560,5 +1560,23 @@
     "imdbId": "tt12042730",
     "language": "English, Chinese",
     "country": "United States"
+  },
+  {
+    "id": 667,
+    "title": "Swordfish",
+    "year": "2001",
+    "genre": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "director": "Dominic Sena",
+    "duration": "99 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmVlOGM1YjQtNzMzYS00ZmY5LTlkMDQtN2EyZTQ4NTExNjNjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "description": "When the DEA shut down its dummy corporation operation codenamed SWORDFISH in 1986, they had generated $400 million which they let sit around; fifteen years of compound interest has swelled it to $9.5 billion. A covert counter-terrorist unit called Black Cell, headed by the duplicitious and suave Gabriel Shear, wants the money to help finance their raise-the-stakes vengeance war against international terrorism, but it's all locked away behind super-encryption. He brings in convicted hacker Stanley Jobson, who only wants to see his daughter Holly again but can't afford the legal fees, to slice into the government mainframes and get the money.",
+    "imdb": "6.5",
+    "imdbId": "tt0244244",
+    "language": "English, German",
+    "country": "United States"
   }
 ]
