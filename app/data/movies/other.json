@@ -1578,5 +1578,23 @@
     "imdbId": "tt0244244",
     "language": "English, German",
     "country": "United States"
+  },
+  {
+    "id": 668,
+    "title": "Event Horizon",
+    "year": "1997",
+    "genre": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "director": "Paul W.S. Anderson",
+    "duration": "96 min",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2M4ZTI2MjMtYjVlNy00Y2E3LTgzM2EtNDA0NTUzZmQxZjY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "description": "In the year 2047, a group of astronauts are sent to investigate and salvage the long-lost starship Event Horizon. The ship mysteriously disappeared seven years ago on its maiden voyage, and with its return comes even more mystery as the crew of the Lewis and Clark discover the real truth behind its disappearance and something even more terrifying.",
+    "imdb": "6.6",
+    "imdbId": "tt0119081",
+    "language": "English, Latin",
+    "country": "United Kingdom, United States"
   }
 ]
